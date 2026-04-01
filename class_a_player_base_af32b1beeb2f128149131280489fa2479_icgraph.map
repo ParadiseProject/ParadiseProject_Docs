@@ -1,0 +1,5 @@
+<map id="APlayerBase::SetCamera_Dynamic" name="APlayerBase::SetCamera_Dynamic">
+<area shape="rect" id="Node000001" title="[옵션 3] 다이나믹" alt="" coords="277,5,448,48"/>
+<area shape="rect" id="Node000002" href="$class_a_player_base.html#a29814d1752c7c53e16cfaa9304b121f2" title="카메라 모드를 순차적으로 변경합니다. (0 &#45;&gt; 1 &#45;&gt; 2 &#45;&gt; 0 loop)" alt="" coords="5,13,229,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="258,27,229,29,229,24,264,27"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="ATitleGameMode" name="ATitleGameMode">
+<area shape="rect" id="Node000001" title="타이틀 레벨의 게임 모드." alt="" coords="5,123,137,192"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="13,5,130,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,87,74,124,69,122,70,92"/>
+</map>

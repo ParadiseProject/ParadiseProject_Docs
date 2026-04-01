@@ -1,0 +1,5 @@
+<map id="UPartyStatusPanel::AddPartyMemberUI" name="UPartyStatusPanel::AddPartyMemberUI">
+<area shape="rect" id="Node000001" title="파티원을 바구니(컨테이너)에 한 명씩 동적으로 추가하고 데이터를 연결합니다." alt="" coords="194,5,335,48"/>
+<area shape="rect" id="Node000002" href="$class_a_in_game_controller.html#a0f33282e13f71be8d79dee4d991e811f" title="생성된 캐릭터(데이터)를 UI와 연동합니다." alt="" coords="5,5,146,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="175,27,146,29,146,24,181,26"/>
+</map>

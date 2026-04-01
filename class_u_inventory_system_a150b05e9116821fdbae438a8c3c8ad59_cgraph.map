@@ -1,0 +1,8 @@
+<map id="UInventorySystem::AddItem" name="UInventorySystem::AddItem">
+<area shape="rect" id="Node000001" title="아이템(퍼밀리어 , 장비)을 인벤토리에 추가하는 함수" alt="" coords="5,37,193,64"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_game_instance.html#a5efdab0e309e3fba0008bddf7d5f14eb" title="데이터 테이블을 조회하여 해당 아이템 ID가 존재하는지 확인하는 함수" alt="" coords="241,29,408,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,48,228,50,222,51,193,53"/>
+<area shape="rect" id="Node000003" href="$class_u_paradise_game_instance.html#aef686533e89ef74a127adac8322b8c51" title="[템플릿] 특정 테이블에서 ID로 데이터를 찾아 해당 구조체로 반환하는 함수" alt="" coords="456,29,623,72"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="408,48,443,51,437,51,409,53"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="499,27,497,19,504,10,518,5,540,3,563,5,578,14,573,13,561,10,540,8,519,10,507,15,502,21,503,30"/>
+</map>

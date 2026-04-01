@@ -1,0 +1,20 @@
+<map id="Source/Paradise/Private" name="Source/Paradise/Private">
+<area shape="rect" id="node1" href="dir_1c1e5407f9cc0b2145161898c17ca360.html" title="Public" alt="" coords="434,139,491,165"/>
+<area shape="rect" id="node3" href="dir_1fb0272a17ff7359ae14e3ccc04f2f9e.html" title="Actors" alt="" coords="124,64,183,91"/>
+<area shape="rect" id="node4" href="dir_ef91e2b0ce6921a032ae7bf2196b1b89.html" title="AI" alt="" coords="207,64,246,91"/>
+<area shape="poly" id="edge1" href="dir_000006_000094.html" alt="" coords="241,88,259,99,299,115,342,127,421,145,416,145,341,133,298,120,256,104,240,94"/>
+<area shape="rect" id="edge1-headlabel" href="dir_000006_000094.html" title="1" alt="" coords="413,128,420,144"/>
+<area shape="rect" id="node5" href="dir_a3ee1c38c1f68116ec15607d460257bc.html" title="Characters" alt="" coords="269,64,355,91"/>
+<area shape="rect" id="node6" href="dir_63f792a05bf3c2f7e18b4c64534722ea.html" title="Components" alt="" coords="379,64,474,91"/>
+<area shape="rect" id="node7" href="dir_c93ff8f3bff3e036c102c2677d5ccdf5.html" title="Data" alt="" coords="498,64,547,91"/>
+<area shape="rect" id="node8" href="dir_e4aa147a472c6447d5163386e2e29937.html" title="Debug" alt="" coords="572,64,631,91"/>
+<area shape="rect" id="node9" href="dir_d04262803d5735ac48d50f9dcdaed337.html" title="Framework" alt="" coords="656,64,742,91"/>
+<area shape="poly" id="edge2" href="dir_000052_000094.html" alt="" coords="672,91,644,104,507,143,506,138,642,99,667,92"/>
+<area shape="rect" id="edge2-headlabel" href="dir_000052_000094.html" title="1" alt="" coords="508,140,515,156"/>
+<area shape="rect" id="node10" href="dir_41f985e2a3699a376114859f907e3b26.html" title="GAS" alt="" coords="766,64,815,91"/>
+<area shape="rect" id="node11" href="dir_56986f928a6511d43d96fd7320d9f8c4.html" title="Interfaces" alt="" coords="839,64,918,91"/>
+<area shape="rect" id="node12" href="dir_179a773d759f441657ea65e71d571d43.html" title="Objects" alt="" coords="943,64,1009,91"/>
+<area shape="rect" id="node13" href="dir_989e52febe33858cf9855250e2c7e6b9.html" title="UI" alt="" coords="1033,64,1071,91"/>
+<area shape="rect" id="clust2" href="dir_dcf1b0bd86b98427029fec6f5d808a4d.html" alt="" coords="27,53,1081,101"/>
+<area shape="rect" id="clust1" href="dir_9faa4af9eaee5396b3a41a8e5882bddd.html" title="Paradise" alt="" coords="16,16,1092,176"/>
+</map>

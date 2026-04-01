@@ -1,0 +1,29 @@
+<map id="UProjectileAttackBase::ActivateAbility" name="UProjectileAttackBase::ActivateAbility">
+<area shape="rect" id="Node000001" title="어빌리티 시작 시 캐릭터에게 현재 사용 중인 스킬 인덱스를 알립니다." alt="" coords="5,164,159,207"/>
+<area shape="rect" id="Node000002" href="$class_u_projectile_attack_base.html#a83dcf8c11b32f5e4d3b1b75fc437917a" title="어빌리티 종료 시 캐릭터의 스킬 시전 상태를 초기화(&#45;1)합니다." alt="" coords="685,5,839,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,161,160,140,206,120,328,82,454,56,572,39,672,31,667,33,572,44,455,61,330,88,208,125,163,145,122,166"/>
+<area shape="rect" id="Node000003" href="$class_u_base_gameplay_ability.html#a760a04250fb0d6ff5862419adfb91746" title="캐릭터에게서 전투 데이터를 가져오는 함수 (캐싱 적용됨)" alt="" coords="669,205,855,248"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="159,188,460,207,657,220,652,221,460,212,159,193"/>
+<area shape="rect" id="Node000005" href="$class_u_projectile_attack_base.html#a6e256accd4d33dbf631d52000ad3363c" title="WaitGameplayEvent 태스크에서 발사 이벤트가 감지되었을 때 호출됩니다" alt="" coords="212,135,406,177"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="158,173,199,169,194,172,160,178"/>
+<area shape="rect" id="Node000010" href="$class_u_base_gameplay_ability.html#a01974cc4dd8a8cc098cad4a743ec780d" title="몽타주를 재생하고 종료 콜백(OnMontageCompleted)을 자동으로 연결해주는 헬퍼 함수" alt="" coords="207,277,412,320"/>
+<area shape="poly" id="edge13_Node000001_Node000010" title=" " alt="" coords="117,204,208,256,237,271,232,271,205,261,116,210"/>
+<area shape="rect" id="Node000004" href="$class_u_base_gameplay_ability.html#a59ddd0509dff591e3c0f4471d1965d28" title="(안전용) CheckCost, ApplyCooldown 등 CDO에서 호출될 때 사용하는 함수입니다. 멤버 변수를 절대 수정하지 않고, 즉석에서 인터페이스를 통해 데이터를 가져옵니다..." alt="" coords="914,205,1121,248"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="855,224,901,227,895,227,855,229"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="360,132,459,95,568,65,673,43,668,45,569,70,461,100,362,137"/>
+<area shape="poly" id="edge12_Node000005_Node000003" title=" " alt="" coords="407,168,656,209,651,211,407,174"/>
+<area shape="rect" id="Node000006" href="$class_u_projectile_attack_base.html#a68b4ba8c1c07c08430dadfaf5a16b014" title="투사체 1발을 실제로 스폰하는 헬퍼 함수 (타이머가 반복 호출함)" alt="" coords="463,109,616,152"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="406,143,450,140,445,141,407,148"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="585,106,618,88,642,73,666,58,677,55,682,53,669,62,644,77,621,93,587,111"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="584,150,668,191,685,200,679,199,666,196,583,155"/>
+<area shape="rect" id="Node000007" href="$class_a_character_base.html#a3771cab3e319cdd5497800e1badf454f" title="캐싱된 타겟(무기 or 몸체)을 기준으로 최종 발사 트랜스폼(위치+회전) 반환" alt="" coords="667,72,857,115"/>
+<area shape="poly" id="edge9_Node000006_Node000007" title=" " alt="" coords="616,115,654,111,649,113,617,120"/>
+<area shape="rect" id="Node000009" href="$class_u_base_gameplay_ability.html#a9170b2d104519c104b5619af442fe3f6" title="GameplayEffect를 적용하기 위한 스펙 핸들(SpecHandle)을 생성합니다. (택배 포장)." alt="" coords="684,139,840,181"/>
+<area shape="poly" id="edge11_Node000006_Node000009" title=" " alt="" coords="616,138,671,147,666,148,617,143"/>
+<area shape="rect" id="Node000008" href="$class_a_character_base.html#a4f2bf34d88a2c3897192106852758569" title="자식 클래스들이 무기 메쉬를 던져줄 수 있도록 가상 함수 선언" alt="" coords="905,80,1130,107"/>
+<area shape="poly" id="edge10_Node000007_Node000008" title=" " alt="" coords="857,91,892,93,886,94,857,96"/>
+<area shape="rect" id="Node000011" href="$class_u_base_gameplay_ability.html#a05e93f10b0508f2f152b2ce40a8b8b43" title="몽타주 재생이 끝났거나, 중단되었을 때 호출됩니다. 어빌리티를 종료(EndAbility)시킵니다." alt="" coords="460,277,619,320"/>
+<area shape="poly" id="edge14_Node000010_Node000011" title=" " alt="" coords="412,296,447,299,442,299,413,301"/>
+<area shape="rect" id="Node000012" href="$class_u_base_gameplay_ability.html#a5bdb6376675dae1192b0ffd1f375ab8f" title="어빌리티 종료 시 캐릭터의 스킬 시전 상태를 초기화(&#45;1)합니다." alt="" coords="684,277,840,320"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="620,296,671,299,665,299,620,301"/>
+</map>

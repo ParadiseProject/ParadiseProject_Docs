@@ -1,0 +1,7 @@
+<map id="USquadSubsystem" name="USquadSubsystem">
+<area shape="rect" id="Node000001" title="로비 편성 UI와 인게임(3인 플레이어 스폰 및 스위칭) 사이의 데이터를 관리하는 서브시스템" alt="" coords="91,144,278,491"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,16,177,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,96,127,144,121,145,108,102"/>
+<area shape="rect" id="Node000003" href="$class_i_paradise_save_interface.html" title=" " alt="" coords="202,5,357,96"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="260,108,248,146,244,143,257,112"/>
+</map>

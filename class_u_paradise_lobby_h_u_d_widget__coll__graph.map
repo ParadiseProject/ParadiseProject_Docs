@@ -1,0 +1,5 @@
+<map id="UParadiseLobbyHUDWidget" name="UParadiseLobbyHUDWidget">
+<area shape="rect" id="Node000001" title="로비 UI의 최상위 컨테이너 (View)." alt="" coords="5,123,193,363"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="54,5,144,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,87,102,123,97,122,99,92"/>
+</map>

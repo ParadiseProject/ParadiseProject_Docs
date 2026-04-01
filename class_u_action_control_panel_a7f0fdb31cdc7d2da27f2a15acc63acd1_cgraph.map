@@ -1,0 +1,12 @@
+<map id="UActionControlPanel::RefreshActionPanel" name="UActionControlPanel::RefreshActionPanel">
+<area shape="rect" id="Node000001" title="특정 플레이어 인덱스의 데이터를 기반으로 액션 패널 전체를 스스로 갱신합니다." alt="" coords="5,129,151,172"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_game_instance.html#aef686533e89ef74a127adac8322b8c51" title="[템플릿] 특정 테이블에서 ID로 데이터를 찾아 해당 구조체로 반환하는 함수" alt="" coords="201,29,368,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,127,197,82,213,77,208,80,200,86,117,131"/>
+<area shape="rect" id="Node000003" href="$class_u_action_control_panel.html#a6f6200dc9c8fde0744a09e4014676cd9" title="데이터 테이블을 기반으로 패널 전체를 초기화합니다." alt="" coords="213,96,356,139"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="150,136,199,130,195,133,152,141"/>
+<area shape="rect" id="Node000004" href="$class_u_action_control_panel.html#ac4e5321ef453e4f0b535ab6c68c421d3" title="특정 어빌리티 실행 시, 다른 액션 버튼들의 터치를 차단하거나 해제합니다." alt="" coords="199,163,370,205"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="151,160,186,167,181,169,152,165"/>
+<area shape="rect" id="Node000005" href="$class_u_action_control_panel.html#a6208f8448876b09584351b5ba60e4eb9" title="현재 선택된 캐릭터 인덱스에 따라 태그 버튼의 활성화 상태를 업데이트합니다." alt="" coords="213,229,356,272"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="116,170,200,215,213,223,208,223,197,220,115,175"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="245,28,243,19,250,10,264,5,284,3,307,5,321,13,316,14,305,10,284,8,265,10,253,15,249,21,250,29"/>
+</map>

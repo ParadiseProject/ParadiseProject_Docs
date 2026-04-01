@@ -1,0 +1,5 @@
+<map id="UActionControlPanel" name="UActionControlPanel">
+<area shape="rect" id="Node000001" title="우측 하단 전투 컨트롤러 레이아웃입니다. 개별 슬롯 및 버튼의 상태를 데이터에 따라 관리합니다." alt="" coords="5,123,179,491"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="48,5,137,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,87,95,123,90,123,92,92"/>
+</map>

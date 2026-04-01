@@ -1,0 +1,6 @@
+<map id="ACharacterBase::GetHitMontage" name="ACharacterBase::GetHitMontage">
+<area shape="rect" id="Node000001" title="피격 몽타주를 반환하는 가상 함수" alt="" coords="274,29,487,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="425,14,411,11,380,8,352,10,337,15,333,20,341,30,336,28,328,21,334,11,351,5,380,3,412,5,430,15"/>
+<area shape="rect" id="Node000002" href="$class_a_character_base.html#a0e1c795bad906b7778ab3418afaa82fa" title="데미지를 받았을 때 호출되는 피격 연출 통합 함수" alt="" coords="5,29,226,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="255,43,226,45,226,40,261,43"/>
+</map>

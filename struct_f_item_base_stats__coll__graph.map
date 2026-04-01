@@ -1,0 +1,5 @@
+<map id="FItemBaseStats" name="FItemBaseStats">
+<area shape="rect" id="Node000001" title="아이템의 수치(Data)와 로직적인 속성을 담당하는 최상위 부모 구조체입니다." alt="" coords="5,123,116,299"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="8,5,114,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="61,87,63,123,58,123,60,92"/>
+</map>

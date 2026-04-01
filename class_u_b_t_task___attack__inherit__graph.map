@@ -1,0 +1,5 @@
+<map id="UBTTask_Attack" name="UBTTask_Attack">
+<area shape="rect" id="Node000001" title="몬스터가 타겟에게 도달했을 때 공격 로직(로그 출력 등)을 수행하는 비헤이비어 트리 태스크 클래스입니다." alt="" coords="5,123,137,213"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="23,5,120,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="72,87,74,124,69,123,70,92"/>
+</map>

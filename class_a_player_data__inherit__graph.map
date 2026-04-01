@@ -1,0 +1,7 @@
+<map id="APlayerData" name="APlayerData">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,123,206,1045"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="26,5,68,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="52,87,59,123,53,123,52,92"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="92,5,239,75"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="161,87,159,123,154,123,160,92"/>
+</map>

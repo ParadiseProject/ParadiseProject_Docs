@@ -1,0 +1,7 @@
+<map id="ADamageTextActor::InitializeDamageText" name="ADamageTextActor::InitializeDamageText">
+<area shape="rect" id="Node000001" title="위젯에 데미지를 전달하고, 지정된 시간 후 자동으로 풀로 반납하는 타이머를 작동시킵니다." alt="" coords="5,5,197,48"/>
+<area shape="rect" id="Node000002" href="$class_u_damage_text_widget.html#a3d1049ed93353d7dfa373052861205c0" title="전달받은 데미지 수치를 텍스트 블록에 적용하고 크리티컬 여부에 따라 스타일을 변경합니다." alt="" coords="245,5,399,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,24,232,26,227,27,197,29"/>
+<area shape="rect" id="Node000003" href="$class_u_damage_text_widget.html#a84f30eef09cb414be1928a559bb4f848" title="데미지 텍스트가 팝업되는 애니메이션을 C++에서 직접 실행합니다." alt="" coords="447,5,601,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="399,24,434,27,429,27,399,29"/>
+</map>

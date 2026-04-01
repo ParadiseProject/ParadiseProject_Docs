@@ -1,0 +1,14 @@
+<map id="UPartyStatusPanel::AddPartyMemberUI" name="UPartyStatusPanel::AddPartyMemberUI">
+<area shape="rect" id="Node000001" title="파티원을 바구니(컨테이너)에 한 명씩 동적으로 추가하고 데이터를 연결합니다." alt="" coords="5,129,147,172"/>
+<area shape="rect" id="Node000002" href="$class_u_character_status_widget.html#a0f0994446143efe63407851dc3a2132a" title="ASC가 완벽히 초기화된 직후 외부에서 호출하여 UI와 GAS를 연결합니다." alt="" coords="195,39,362,81"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,126,194,91,210,86,205,89,196,96,122,131"/>
+<area shape="rect" id="Node000005" href="$class_u_paradise_game_instance.html#aef686533e89ef74a127adac8322b8c51" title="[템플릿] 특정 테이블에서 ID로 데이터를 찾아 해당 구조체로 반환하는 함수" alt="" coords="195,129,362,172"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="147,148,182,150,177,152,148,153"/>
+<area shape="rect" id="Node000006" href="$class_u_character_status_widget.html#a91da53ccaf4270af84d1d118358b963c" title="캐릭터의 초상화 이미지를 동적으로 설정합니다. (Data&#45;Driven)" alt="" coords="195,196,362,239"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="143,170,200,190,194,191,142,175"/>
+<area shape="rect" id="Node000003" href="$class_u_character_status_widget.html#a8df118c37560a8c7f450335f2cfd6da5" title="체력 변경 시 호출되는 콜백 함수." alt="" coords="410,5,577,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="362,44,397,41,392,43,363,50"/>
+<area shape="rect" id="Node000004" href="$class_u_character_status_widget.html#a3e8094cea0a68ca3874cd970e88727c5" title="마나 변경 시 호출되는 콜백 함수." alt="" coords="410,72,577,115"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="362,70,397,78,392,78,363,76"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="240,128,238,119,245,110,258,105,278,103,300,105,315,114,309,114,299,110,278,108,259,110,248,115,243,121,245,130"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="UBaseAttributeSet" name="UBaseAttributeSet">
+<area shape="rect" id="Node000001" title="게임 내 모든 유닛(플레이어, 몬스터, 소환수)이 공유하는 기본 스탯 클래스" alt="" coords="5,123,205,533"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="60,5,150,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,87,108,123,103,123,105,92"/>
+</map>

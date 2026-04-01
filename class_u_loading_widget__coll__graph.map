@@ -1,0 +1,7 @@
+<map id="ULoadingWidget" name="ULoadingWidget">
+<area shape="rect" id="Node000001" title="비동기 로딩 진행률을 시각적으로 표시하는 위젯 클래스." alt="" coords="44,189,201,488"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,27,95,96"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="63,108,86,190,81,190,62,113"/>
+<area shape="rect" id="Node000003" href="$struct_f_special_loading_images.html" title="상황별 로딩 배경 이미지 세트 구조체" alt="" coords="119,5,269,117"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="181,114,168,174,163,172,179,119"/>
+</map>

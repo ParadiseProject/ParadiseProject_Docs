@@ -1,0 +1,5 @@
+<map id="USummonCostWidget" name="USummonCostWidget">
+<area shape="rect" id="Node000001" title="소환에 필요한 코스트(자원)의 상태를 실시간으로 표시하는 위젯입니다." alt="" coords="5,123,168,235"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="42,5,132,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,87,89,123,84,122,86,92"/>
+</map>

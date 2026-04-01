@@ -1,0 +1,5 @@
+<map id="UParadiseStageSelectWidget" name="UParadiseStageSelectWidget">
+<area shape="rect" id="Node000001" title="스테이지 선택 화면 메인 위젯." alt="" coords="5,123,189,341"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="52,5,142,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,87,100,123,95,122,97,92"/>
+</map>

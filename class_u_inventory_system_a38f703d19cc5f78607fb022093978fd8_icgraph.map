@@ -1,0 +1,6 @@
+<map id="UInventorySystem::GetOwnedFamiliars" name="UInventorySystem::GetOwnedFamiliars">
+<area shape="rect" id="Node000001" title=" " alt="" coords="242,29,442,72"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="380,13,366,10,342,8,319,10,305,15,299,21,301,30,296,27,294,19,302,10,318,5,342,3,368,5,385,14"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_squad_main_widget.html#a76ac7f88460539e62b75c3775508a09b" title="현재 탭에 맞는 데이터를 수집하여 인벤토리 패널을 갱신합니다." alt="" coords="5,29,194,72"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="224,51,194,53,194,48,229,50"/>
+</map>

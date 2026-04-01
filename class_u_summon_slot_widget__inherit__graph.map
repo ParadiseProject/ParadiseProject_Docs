@@ -1,0 +1,5 @@
+<map id="USummonSlotWidget" name="USummonSlotWidget">
+<area shape="rect" id="Node000001" title="소환 패널의 개별 슬롯 UI (View)" alt="" coords="5,123,180,384"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="48,5,138,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,87,95,123,90,123,92,92"/>
+</map>

@@ -1,0 +1,16 @@
+<map id="UBaseGameplayAbility::GetCombatDataFromActor" name="UBaseGameplayAbility::GetCombatDataFromActor">
+<area shape="rect" id="Node000001" title="캐릭터에게서 전투 데이터를 가져오는 함수 (캐싱 적용됨)" alt="" coords="706,95,892,138"/>
+<area shape="rect" id="Node000002" href="$class_u_area_action_base.html#a4b8eebe1404f39d0bf1f21c0511dceb9" title="어빌리티 실행 진입점." alt="" coords="213,7,394,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="760,85,714,53,686,38,658,27,590,13,521,8,455,10,396,16,394,11,454,5,521,3,591,8,659,22,689,34,717,49,765,85"/>
+<area shape="rect" id="Node000003" href="$class_u_projectile_attack_base.html#a77e8cd88f9a1e808d2947e056cc4abb5" title="어빌리티 시작 시 캐릭터에게 현재 사용 중인 스킬 인덱스를 알립니다." alt="" coords="5,125,159,167"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="691,124,159,146,159,140,691,118"/>
+<area shape="rect" id="Node000004" href="$class_u_projectile_attack_base.html#a68b4ba8c1c07c08430dadfaf5a16b014" title="투사체 1발을 실제로 스폰하는 헬퍼 함수 (타이머가 반복 호출함)" alt="" coords="477,154,630,197"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="695,142,631,160,630,154,689,143"/>
+<area shape="rect" id="Node000005" href="$class_u_projectile_attack_base.html#a6e256accd4d33dbf631d52000ad3363c" title="WaitGameplayEvent 태스크에서 발사 이벤트가 감지되었을 때 호출됩니다" alt="" coords="207,154,401,197"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="765,148,717,184,689,200,659,211,622,220,584,224,508,224,436,214,375,200,375,195,437,209,508,218,584,219,621,215,658,206,686,195,714,180,760,149"/>
+<area shape="rect" id="Node000006" href="$class_u_area_action_base.html#a0007d2d678769d53b6da1599de64afac" title="WaitGameplayEvent 태스크에서 이벤트(타격)가 감지되었을 때 호출됩니다." alt="" coords="449,37,658,79"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="690,91,646,83,646,77,695,91"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="459,176,402,178,401,173,464,175"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="189,161,159,159,159,153,194,160"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="431,44,395,42,395,37,436,43"/>
+</map>

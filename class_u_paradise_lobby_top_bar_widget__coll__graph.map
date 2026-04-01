@@ -1,0 +1,5 @@
+<map id="UParadiseLobbyTopBarWidget" name="UParadiseLobbyTopBarWidget">
+<area shape="rect" id="Node000001" title="로비 상단의 재화 정보 및 시스템 메뉴(설정, 나가기)를 표시하는 위젯." alt="" coords="5,123,194,320"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="55,5,144,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,87,102,123,97,122,99,92"/>
+</map>

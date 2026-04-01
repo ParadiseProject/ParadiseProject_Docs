@@ -1,0 +1,5 @@
+<map id="FUnitBaseStats" name="FUnitBaseStats">
+<area shape="rect" id="Node000001" title="모든 유닛(플레이어, 몬스터, 소환수)의 공통 기초 능력치를 정의하는 부모 구조체" alt="" coords="5,123,134,341"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="16,5,123,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,87,72,123,67,123,69,92"/>
+</map>

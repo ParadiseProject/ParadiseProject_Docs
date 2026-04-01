@@ -1,0 +1,7 @@
+<map id="ASkillCasterUnit::GetFXPayloads" name="ASkillCasterUnit::GetFXPayloads">
+<area shape="rect" id="Node000001" title="특정 상황(EventType)에 맞는 최종 연출 데이터(Payload)를 반환합니다. (기본값: nullptr)" alt="" coords="5,47,224,73"/>
+<area shape="rect" id="Node000002" href="$class_a_skill_caster_unit.html#a75150ac3eea34f84d6268e0687312eb8" title="인덱스를 기반으로 특정 스킬의 FX 연출 데이터(Payload)를 반환합니다." alt="" coords="272,5,444,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="216,43,259,40,254,41,217,49"/>
+<area shape="rect" id="Node000003" href="$class_a_skill_caster_unit.html#a6b51515b4de83867897554e1443267cd" title="추가: 인덱스를 기반으로 특정 스킬의 &#39;타격&#39; FX 연출을 반환합니다." alt="" coords="272,72,444,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="217,71,259,79,254,80,217,77"/>
+</map>

@@ -1,0 +1,6 @@
+<map id="UParadiseGachaResultSlotWidget::OnSlotDataSet" name="UParadiseGachaResultSlotWidget::OnSlotDataSet">
+<area shape="rect" id="Node000001" title="환산 재화 수량 텍스트 (예: &quot;200&quot;) *‍/ UPROPERTY(meta = (BindWidgetOptional)) TObjectPtr&lt;UTextBlock&gt; Text_Value ..." alt="" coords="235,29,416,72"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="361,13,349,10,325,8,304,10,290,15,285,21,287,30,282,27,280,19,287,10,303,5,325,3,350,5,366,14"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_gacha_result_slot_widget.html#aad22995a01e73ba87cc953c132093a77" title="슬롯에 표시할 가챠 결과 데이터를 주입합니다." alt="" coords="5,29,187,72"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="217,51,187,53,187,48,222,50"/>
+</map>

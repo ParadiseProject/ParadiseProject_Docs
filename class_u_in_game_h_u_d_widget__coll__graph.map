@@ -1,0 +1,5 @@
+<map id="UInGameHUDWidget" name="UInGameHUDWidget">
+<area shape="rect" id="Node000001" title="인게임 화면의 최상위 HUD 컨테이너입니다." alt="" coords="5,123,193,469"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="10,5,189,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,87,102,123,97,123,99,92"/>
+</map>

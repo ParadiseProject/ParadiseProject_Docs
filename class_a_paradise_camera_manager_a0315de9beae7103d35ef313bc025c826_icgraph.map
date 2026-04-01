@@ -1,0 +1,9 @@
+<map id="AParadiseCameraManager::UpdateCameraSystem" name="AParadiseCameraManager::UpdateCameraSystem">
+<area shape="rect" id="Node000001" title="카메라 시점을 현재 상태(전멸 여부, 자동 모드 여부)에 따라 갱신합니다." alt="" coords="456,39,633,81"/>
+<area shape="rect" id="Node000002" href="$class_a_in_game_controller.html#a827d57f1f12c3f3fcfd1053d7587e8e5" title="캐릭터 사망 시 호출되어 다음 생존 캐릭터로 자동 교체합니다." alt="" coords="249,5,390,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="438,45,390,40,390,34,444,45"/>
+<area shape="rect" id="Node000003" href="$class_a_paradise_camera_manager.html#ac62406a81add21054691dbfc86da9e9a" title="궁극기 전용 카메라 연출 종료 및 복귀" alt="" coords="231,72,408,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="443,75,409,83,408,78,438,76"/>
+<area shape="rect" id="Node000004" href="$class_a_paradise_camera_manager.html#ab1958b6e820d95a5d6def77f508ca70c" title="궁극기 전용 카메라 연출 시작" alt="" coords="5,72,183,115"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="213,94,183,96,183,91,218,93"/>
+</map>

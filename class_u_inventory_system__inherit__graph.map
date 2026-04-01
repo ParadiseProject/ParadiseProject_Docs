@@ -1,0 +1,7 @@
+<map id="UInventorySystem" name="UInventorySystem">
+<area shape="rect" id="Node000001" title="플레이어(지휘관)의 자산(영웅, 병사, 장비)을 관리하는 컴포넌트" alt="" coords="87,144,282,512"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,16,177,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,97,125,144,120,144,107,102"/>
+<area shape="rect" id="Node000003" href="$class_i_paradise_save_interface.html" title=" " alt="" coords="202,5,357,96"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="260,108,250,146,245,143,258,112"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="UBaseGameplayAbility::PlayMontageAndWaitCallback" name="UBaseGameplayAbility::PlayMontageAndWaitCallback">
+<area shape="rect" id="Node000001" title="몽타주를 재생하고 종료 콜백(OnMontageCompleted)을 자동으로 연결해주는 헬퍼 함수" alt="" coords="5,5,211,48"/>
+<area shape="rect" id="Node000002" href="$class_u_base_gameplay_ability.html#a05e93f10b0508f2f152b2ce40a8b8b43" title="몽타주 재생이 끝났거나, 중단되었을 때 호출됩니다. 어빌리티를 종료(EndAbility)시킵니다." alt="" coords="259,5,418,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,24,246,27,240,27,211,29"/>
+<area shape="rect" id="Node000003" href="$class_u_base_gameplay_ability.html#a5bdb6376675dae1192b0ffd1f375ab8f" title="어빌리티 종료 시 캐릭터의 스킬 시전 상태를 초기화(&#45;1)합니다." alt="" coords="466,5,622,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="418,24,453,27,448,27,418,29"/>
+</map>

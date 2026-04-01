@@ -1,0 +1,7 @@
+<map id="AInGamePlayerState" name="AInGamePlayerState">
+<area shape="rect" id="Node000001" title="게임 세션 동안의 지휘관(Player) 상태 및 스쿼드 데이터를 관리하는 클래스" alt="" coords="11,123,229,491"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,93,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="62,86,74,123,68,123,62,92"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="117,5,264,75"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="179,86,171,124,166,122,177,91"/>
+</map>

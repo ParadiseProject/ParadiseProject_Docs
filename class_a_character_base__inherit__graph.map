@@ -1,0 +1,17 @@
+<map id="ACharacterBase" name="ACharacterBase">
+<area shape="rect" id="Node000001" title=" " alt="" coords="124,144,325,747"/>
+<area shape="rect" id="Node000005" href="$class_a_player_base.html" title=" " alt="" coords="5,848,204,1344"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="166,764,153,849,148,848,167,759"/>
+<area shape="rect" id="Node000006" href="$class_a_unit_base.html" title=" " alt="" coords="228,795,462,1397"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="283,759,292,795,287,795,283,764"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="42,16,119,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,97,127,170,122,171,99,102"/>
+<area shape="rect" id="Node000003" href="$class_i_combat_interface.html" title=" " alt="" coords="143,5,307,96"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="225,108,227,144,222,144,225,114"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="332,16,478,85"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="383,101,328,226,323,225,384,96"/>
+<area shape="rect" id="Node000007" href="$class_a_home_base.html" title=" " alt="" coords="202,1563,310,1675"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="292,1410,267,1564,262,1562,289,1414"/>
+<area shape="rect" id="Node000008" href="$class_a_skill_caster_unit.html" title="평타 외에 여러 개의 액티브 스킬을 사용하는 유닛(보스, 특수 패밀리어 등)의 클래스입니다." alt="" coords="334,1445,532,1792"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="399,1410,406,1446,401,1445,397,1415"/>
+</map>

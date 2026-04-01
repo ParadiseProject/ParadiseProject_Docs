@@ -1,0 +1,5 @@
+<map id="UParadiseCommonButton::SetGlowRingActive" name="UParadiseCommonButton::SetGlowRingActive">
+<area shape="rect" id="Node000001" title="빙글빙글 도는 빛 링 이펙트를 개별적으로 켜거나 끕니다. (오토 모드 등)" alt="" coords="227,5,400,48"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_common_button.html#a964a737696190f89879694afee427988" title="태그 버튼의 활성/비활성 시각 상태를 설정합니다." alt="" coords="5,5,179,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="209,27,179,29,179,24,214,26"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="UObjectPoolSubsystem::SpawnPoolActor" name="UObjectPoolSubsystem::SpawnPoolActor">
+<area shape="rect" id="Node000001" title="풀에서 액터를 가져올 때 특정 타입(T)으로 캐스팅하여 반환하는 템플릿 함수" alt="" coords="5,5,167,48"/>
+<area shape="rect" id="Node000002" href="$class_u_object_pool_subsystem.html#acadb5742a8d56e03e3eeab9a300f4f1d" title="오브젝트 풀을 조회하여 액터를 가져오거나, 없으면 새로 생성하는 핵심 함수" alt="" coords="215,5,376,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,24,202,26,197,27,167,29"/>
+</map>

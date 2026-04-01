@@ -1,0 +1,7 @@
+<map id="ADamageTextActor::UPROPERTY" name="ADamageTextActor::UPROPERTY">
+<area shape="rect" id="Node000001" title="데미지 텍스트가 화면에 체류하는 시간 (초 단위)." alt="" coords="280,31,506,57"/>
+<area shape="rect" id="Node000002" href="$class_a_damage_text_actor.html#a1dbd65eeb0a3dec0077d5aa57f4b10b1" title="위젯이 위로 떠오르는 거리 (cm 단위)." alt="" coords="5,5,232,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="261,32,232,32,232,26,267,32"/>
+<area shape="rect" id="Node000003" href="$class_a_damage_text_actor.html#ab007934e2d33fe56fc2087c75f4312bf" title="위젯이 떠오르는 속도 (초당 cm)." alt="" coords="5,56,232,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="261,56,232,62,232,56,267,56"/>
+</map>

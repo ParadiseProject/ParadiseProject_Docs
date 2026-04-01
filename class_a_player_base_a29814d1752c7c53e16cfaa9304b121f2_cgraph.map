@@ -1,0 +1,9 @@
+<map id="APlayerBase::SwitchCameraMode" name="APlayerBase::SwitchCameraMode">
+<area shape="rect" id="Node000001" title="카메라 모드를 순차적으로 변경합니다. (0 &#45;&gt; 1 &#45;&gt; 2 &#45;&gt; 0 loop)" alt="" coords="5,80,229,107"/>
+<area shape="rect" id="Node000002" href="$class_a_player_base.html#ac45295f42eb44d35b36c5f98f6ad958b" title="[옵션 2] 클래식" alt="" coords="277,5,448,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,77,269,51,264,54,170,82"/>
+<area shape="rect" id="Node000003" href="$class_a_player_base.html#afff3029d7ca4e151e19ebd15cd3af410" title="[옵션 1] 2.5D Default" alt="" coords="277,72,448,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="229,91,264,93,258,94,229,96"/>
+<area shape="rect" id="Node000004" href="$class_a_player_base.html#af32b1beeb2f128149131280489fa2479" title="[옵션 3] 다이나믹" alt="" coords="277,139,448,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="169,105,269,133,264,135,169,110"/>
+</map>

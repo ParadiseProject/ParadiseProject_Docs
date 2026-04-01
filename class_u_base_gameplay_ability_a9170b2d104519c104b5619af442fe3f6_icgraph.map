@@ -1,0 +1,13 @@
+<map id="UBaseGameplayAbility::MakeSpecHandle" name="UBaseGameplayAbility::MakeSpecHandle">
+<area shape="rect" id="Node000001" title="GameplayEffect를 적용하기 위한 스펙 핸들(SpecHandle)을 생성합니다. (택배 포장)." alt="" coords="706,39,863,81"/>
+<area shape="rect" id="Node000002" href="$class_u_projectile_attack_base.html#a68b4ba8c1c07c08430dadfaf5a16b014" title="투사체 1발을 실제로 스폰하는 헬퍼 함수 (타이머가 반복 호출함)" alt="" coords="477,5,630,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="688,47,631,40,631,35,694,47"/>
+<area shape="rect" id="Node000005" href="$class_u_area_action_base.html#a0007d2d678769d53b6da1599de64afac" title="WaitGameplayEvent 태스크에서 이벤트(타격)가 감지되었을 때 호출됩니다." alt="" coords="449,72,658,115"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="693,73,659,81,659,76,688,74"/>
+<area shape="rect" id="Node000003" href="$class_u_projectile_attack_base.html#a6e256accd4d33dbf631d52000ad3363c" title="WaitGameplayEvent 태스크에서 발사 이벤트가 감지되었을 때 호출됩니다" alt="" coords="207,5,401,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="459,27,402,29,401,24,464,26"/>
+<area shape="rect" id="Node000004" href="$class_u_projectile_attack_base.html#a77e8cd88f9a1e808d2947e056cc4abb5" title="어빌리티 시작 시 캐릭터에게 현재 사용 중인 스킬 인덱스를 알립니다." alt="" coords="5,5,159,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="189,27,159,29,158,24,194,26"/>
+<area shape="rect" id="Node000006" href="$class_u_area_action_base.html#a4b8eebe1404f39d0bf1f21c0511dceb9" title="어빌리티 실행 진입점." alt="" coords="213,72,394,115"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="431,93,395,96,395,91,436,93"/>
+</map>

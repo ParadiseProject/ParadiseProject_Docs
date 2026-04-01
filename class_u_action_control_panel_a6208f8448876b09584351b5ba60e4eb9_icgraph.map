@@ -1,0 +1,7 @@
+<map id="UActionControlPanel::UpdateTagButtons" name="UActionControlPanel::UpdateTagButtons">
+<area shape="rect" id="Node000001" title="현재 선택된 캐릭터 인덱스에 따라 태그 버튼의 활성화 상태를 업데이트합니다." alt="" coords="199,39,342,81"/>
+<area shape="rect" id="Node000002" href="$class_u_action_control_panel.html#a622ba6b821d01407efd997814bd4e3d4" title="로비 편성 데이터(SquadSubsystem)를 읽어와 태그 버튼의 얼굴 이미지를 세팅합니다." alt="" coords="6,5,150,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,46,150,42,150,36,186,44"/>
+<area shape="rect" id="Node000003" href="$class_u_action_control_panel.html#a7f0fdb31cdc7d2da27f2a15acc63acd1" title="특정 플레이어 인덱스의 데이터를 기반으로 액션 패널 전체를 스스로 갱신합니다." alt="" coords="5,72,151,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="181,76,152,83,151,78,186,74"/>
+</map>

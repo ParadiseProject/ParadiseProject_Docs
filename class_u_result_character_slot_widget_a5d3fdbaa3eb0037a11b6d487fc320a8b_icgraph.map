@@ -1,0 +1,5 @@
+<map id="UResultCharacterSlotWidget::SetSlotData" name="UResultCharacterSlotWidget::SetSlotData">
+<area shape="rect" id="Node000001" title="슬롯 데이터를 갱신합니다." alt="" coords="254,5,444,48"/>
+<area shape="rect" id="Node000002" href="$class_u_result_character_panel_widget.html#ad127095d0dc662415578fefaad890b96" title="캐릭터 데이터 목록을 받아 슬롯들을 생성/갱신합니다." alt="" coords="5,5,206,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="235,27,206,29,206,24,240,26"/>
+</map>

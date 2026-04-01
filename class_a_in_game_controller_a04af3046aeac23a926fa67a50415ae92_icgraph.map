@@ -1,0 +1,7 @@
+<map id="AInGameController::GetOrCreateInGameHUD" name="AInGameController::GetOrCreateInGameHUD">
+<area shape="rect" id="Node000001" title="생성된 HUD 위젯 인스턴스를 반환합니다." alt="" coords="212,39,383,81"/>
+<area shape="rect" id="Node000002" href="$class_a_in_game_controller.html#a0f33282e13f71be8d79dee4d991e811f" title="생성된 캐릭터(데이터)를 UI와 연동합니다." alt="" coords="14,5,155,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,45,155,40,155,35,199,43"/>
+<area shape="rect" id="Node000003" href="$class_a_in_game_controller.html#a437af65ab68bd3423c5951aff2f36271" title="액션 패널의 활성화 여부를 설정합니다." alt="" coords="5,72,164,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="193,76,165,84,164,78,199,75"/>
+</map>

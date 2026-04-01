@@ -1,0 +1,5 @@
+<map id="ASkillCasterUnit::GetCombatActionData" name="ASkillCasterUnit::GetCombatActionData">
+<area shape="rect" id="Node000001" title="실제 전투 데이터를 조회하는 함수" alt="" coords="5,5,199,48"/>
+<area shape="rect" id="Node000002" href="$class_a_skill_caster_unit.html#a777a38f929b17b0ee4f61718fe1cdc09" title="인덱스를 기반으로 특정 스킬의 전투 데이터를 가져옵니다." alt="" coords="247,5,419,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="199,24,234,26,229,27,199,29"/>
+</map>

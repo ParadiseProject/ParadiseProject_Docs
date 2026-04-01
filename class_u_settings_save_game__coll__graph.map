@@ -1,0 +1,5 @@
+<map id="USettingsSaveGame" name="USettingsSaveGame">
+<area shape="rect" id="Node000001" title="환경설정(볼륨 등)만 저장하는 전용 세이브 게임입니다." alt="" coords="5,123,139,213"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="29,5,115,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,87,75,124,70,123,71,92"/>
+</map>

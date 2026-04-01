@@ -1,0 +1,13 @@
+<map id="FUnitBaseAssets" name="FUnitBaseAssets">
+<area shape="rect" id="Node000001" title="모든 유닛(플레이어, 몬스터, 퍼밀리어)의 공통 리소스 정의한 부모 구조체" alt="" coords="168,123,282,299"/>
+<area shape="rect" id="Node000003" href="$struct_f_a_i_unit_assets.html" title="AI 제어 유닛(적, 퍼밀리어) 공통 리소스" alt="" coords="81,379,210,619"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="198,310,181,380,176,378,196,315"/>
+<area shape="rect" id="Node000006" href="$struct_f_character_assets.html" title="플레이어 캐릭터 전용 리소스 (UI, 스킬 슬롯 등)" alt="" coords="234,347,380,651"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="255,310,266,347,261,347,254,316"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="172,5,279,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="226,87,228,123,223,123,225,92"/>
+<area shape="rect" id="Node000004" href="$struct_f_enemy_assets.html" title="몬스터 전용 에셋 테이블 구조체" alt="" coords="5,699,133,789"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="105,631,85,700,80,698,102,635"/>
+<area shape="rect" id="Node000005" href="$struct_f_familiar_assets.html" title="퍼밀리어 전용 에셋 테이블 구조체" alt="" coords="158,709,285,779"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="189,631,214,710,208,709,185,635"/>
+</map>

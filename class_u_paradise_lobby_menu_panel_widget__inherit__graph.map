@@ -1,0 +1,5 @@
+<map id="UParadiseLobbyMenuPanelWidget" name="UParadiseLobbyMenuPanelWidget">
+<area shape="rect" id="Node000001" title="로비 중앙 우측에 배치되는 메인 메뉴 버튼 그룹 위젯." alt="" coords="5,123,218,299"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="67,5,156,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,87,114,123,109,122,111,92"/>
+</map>

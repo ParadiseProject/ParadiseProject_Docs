@@ -1,0 +1,10 @@
+<map id="UActionControlPanel::InitTagButtons" name="UActionControlPanel::InitTagButtons">
+<area shape="rect" id="Node000001" title="로비 편성 데이터(SquadSubsystem)를 읽어와 태그 버튼의 얼굴 이미지를 세팅합니다." alt="" coords="5,96,149,139"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_game_instance.html#aef686533e89ef74a127adac8322b8c51" title="[템플릿] 특정 테이블에서 ID로 데이터를 찾아 해당 구조체로 반환하는 함수" alt="" coords="213,29,380,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,93,212,76,207,79,150,98"/>
+<area shape="rect" id="Node000003" href="$class_u_squad_subsystem.html#aa13bf523c0675c8e8400e8f7fe0f3f7c" title="인게임 진입 시 GameMode에서 3명의 플레이어를 한 번에 스폰하기 위해 배열 전체를 가져옵니다." alt="" coords="197,96,397,139"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="148,115,184,116,179,118,149,120"/>
+<area shape="rect" id="Node000004" href="$class_u_action_control_panel.html#a6208f8448876b09584351b5ba60e4eb9" title="현재 선택된 캐릭터 인덱스에 따라 태그 버튼의 활성화 상태를 업데이트합니다." alt="" coords="225,163,368,205"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="149,136,213,157,207,158,149,142"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="255,28,253,19,260,10,275,5,297,3,320,5,336,13,331,14,319,10,297,8,276,10,263,15,259,21,260,30"/>
+</map>

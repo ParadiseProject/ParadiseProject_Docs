@@ -1,0 +1,7 @@
+<map id="ALobbyPlayerController::MoveCameraToMenu" name="ALobbyPlayerController::MoveCameraToMenu">
+<area shape="rect" id="Node000001" title="카메라 이동을 요청합니다." alt="" coords="256,39,414,81"/>
+<area shape="rect" id="Node000002" href="$class_a_lobby_player_controller.html#a94650f039ba2d03f5308008f3b7762ae" title="챕터 슬롯 클릭 시 호출. 카메라를 이동하고 지도를 교체합니다." alt="" coords="27,5,186,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="238,47,186,41,186,36,243,46"/>
+<area shape="rect" id="Node000003" href="$class_a_lobby_player_controller.html#a40adf2df8161fc5a311cb6b2ad126e44" title="결과창의 &#39;계속&#39; 버튼이 눌렸을 때 호출됩니다." alt="" coords="5,72,208,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="237,74,209,81,208,76,243,73"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="ALobbyPlayerController::EnterChapterMap" name="ALobbyPlayerController::EnterChapterMap">
+<area shape="rect" id="Node000001" title="챕터 슬롯 클릭 시 호출. 카메라를 이동하고 지도를 교체합니다." alt="" coords="5,5,164,48"/>
+<area shape="rect" id="Node000002" href="$class_a_lobby_player_controller.html#a9902e562690290e5bf88ff24874b610a" title="카메라 이동을 요청합니다." alt="" coords="212,5,370,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,24,199,26,193,27,164,29"/>
+</map>

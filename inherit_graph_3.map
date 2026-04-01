@@ -1,0 +1,5 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,5,132,32"/>
+<area shape="rect" id="Node000001" href="$class_a_in_game_game_state.html" title="인게임 플레이 중의 전역 상태(타이머, 페이즈, 보상 정보)를 관리하는 클래스입니다." alt="" coords="180,5,322,32"/>
+<area shape="poly" id="edge33_Node000000_Node000001" title=" " alt="" coords="147,16,182,19,177,19,148,21"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="FProjectileStats" name="FProjectileStats">
+<area shape="rect" id="Node000001" title="원거리 스킬(투사체)에만 사용되는 전용 전투 수치 데이터 (별도의 엑셀 테이블로 관리)" alt="" coords="5,123,152,320"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="26,5,132,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,87,81,123,76,122,78,92"/>
+</map>

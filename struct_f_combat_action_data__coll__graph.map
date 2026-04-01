@@ -1,0 +1,10 @@
+<map id="FCombatActionData" name="FCombatActionData">
+<area shape="rect" id="Node000001" title=" " alt="" coords="89,500,240,633"/>
+<area shape="rect" id="Node000002" href="$struct_f_action_stats.html" title=" " alt="" coords="5,124,152,428"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,425,143,484,137,484,122,430"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="110,5,216,75"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="145,91,136,125,130,123,147,86"/>
+<area shape="rect" id="Node000004" href="$struct_f_projectile_stats.html" title="원거리 스킬(투사체)에만 사용되는 전용 전투 수치 데이터 (별도의 엑셀 테이블로 관리)" alt="" coords="176,177,323,375"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="181,86,216,177,211,178,180,91"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="223,373,191,485,186,483,219,376"/>
+</map>

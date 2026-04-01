@@ -1,0 +1,7 @@
+<map id="UCharacterStatusWidget::BindToASC" name="UCharacterStatusWidget::BindToASC">
+<area shape="rect" id="Node000001" title="ASC가 완벽히 초기화된 직후 외부에서 호출하여 UI와 GAS를 연결합니다." alt="" coords="5,39,173,81"/>
+<area shape="rect" id="Node000002" href="$class_u_character_status_widget.html#a8df118c37560a8c7f450335f2cfd6da5" title="체력 변경 시 호출되는 콜백 함수." alt="" coords="221,5,388,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,44,208,41,203,43,174,50"/>
+<area shape="rect" id="Node000003" href="$class_u_character_status_widget.html#a3e8094cea0a68ca3874cd970e88727c5" title="마나 변경 시 호출되는 콜백 함수." alt="" coords="221,72,388,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="173,70,208,78,202,78,173,76"/>
+</map>

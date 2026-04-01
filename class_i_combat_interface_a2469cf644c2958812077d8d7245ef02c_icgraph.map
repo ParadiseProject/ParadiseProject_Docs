@@ -1,0 +1,5 @@
+<map id="ICombatInterface::GetFXPayloads" name="ICombatInterface::GetFXPayloads">
+<area shape="rect" id="Node000001" title="특정 상황(EventType)에 맞는 최종 연출 데이터(Payload)를 반환합니다." alt="" coords="244,13,466,40"/>
+<area shape="rect" id="Node000002" href="$class_u_master_cue_notify_static.html#ac7fb329f2c05b2563c3609b6acead64b" title="큐가 실행될 때(즉, 데미지가 들어갈 때) 호출되는 핵심 함수" alt="" coords="5,5,196,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,27,196,29,196,24,231,26"/>
+</map>

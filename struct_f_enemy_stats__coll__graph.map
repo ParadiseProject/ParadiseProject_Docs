@@ -1,0 +1,9 @@
+<map id="FEnemyStats" name="FEnemyStats">
+<area shape="rect" id="Node000001" title="몬스터 전용 스탯 테이블 구조체" alt="" coords="46,592,137,661"/>
+<area shape="rect" id="Node000002" href="$struct_f_a_i_unit_stats.html" title="AI가 제어하는 유닛(몬스터, 패밀리어)이 추가로 가지는 전투 정보 구조체입니다." alt="" coords="5,389,178,544"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,557,94,593,89,591,90,561"/>
+<area shape="rect" id="Node000003" href="$struct_f_unit_base_stats.html" title="모든 유닛(플레이어, 몬스터, 소환수)의 공통 기초 능력치를 정의하는 부모 구조체" alt="" coords="27,123,156,341"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="92,354,94,390,89,389,91,359"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="38,5,145,75"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="92,87,94,123,89,123,92,92"/>
+</map>

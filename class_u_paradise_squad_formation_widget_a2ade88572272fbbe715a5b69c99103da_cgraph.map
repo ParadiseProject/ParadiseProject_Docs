@@ -1,0 +1,5 @@
+<map id="UParadiseSquadFormationWidget::HighlightSlot" name="UParadiseSquadFormationWidget::HighlightSlot">
+<area shape="rect" id="Node000001" title="특정 슬롯을 시각적으로 강조(Highlight)하고, 나머지 슬롯의 강조는 해제합니다." alt="" coords="5,5,224,48"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_squad_slot.html#ab8f373a4143558a9ba3ef0c29e0c5bf8" title="선택 상태(하이라이트) 설정" alt="" coords="272,5,414,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="224,24,259,27,254,27,224,29"/>
+</map>

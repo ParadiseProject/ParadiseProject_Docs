@@ -1,0 +1,5 @@
+<map id="ALobbyPlayerController::ReturnFromGachaToSummon" name="ALobbyPlayerController::ReturnFromGachaToSummon">
+<area shape="rect" id="Node000001" title="결과창의 &#39;계속&#39; 버튼이 눌렸을 때 호출됩니다." alt="" coords="5,5,208,48"/>
+<area shape="rect" id="Node000002" href="$class_a_lobby_player_controller.html#a9902e562690290e5bf88ff24874b610a" title="카메라 이동을 요청합니다." alt="" coords="256,5,414,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,24,243,27,237,27,208,29"/>
+</map>

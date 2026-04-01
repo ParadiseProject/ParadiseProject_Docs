@@ -1,0 +1,5 @@
+<map id="ATitlePlayerController" name="ATitlePlayerController">
+<area shape="rect" id="Node000001" title="타이틀 화면 전용 플레이어 컨트롤러." alt="" coords="5,123,166,256"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="30,5,142,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,87,88,124,83,123,85,92"/>
+</map>

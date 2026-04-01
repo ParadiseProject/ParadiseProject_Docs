@@ -1,0 +1,11 @@
+<map id="APlayerBase" name="APlayerBase">
+<area shape="rect" id="Node000001" title=" " alt="" coords="88,795,287,1291"/>
+<area shape="rect" id="Node000002" href="$class_a_character_base.html" title=" " alt="" coords="87,144,288,747"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,759,190,795,185,794,187,764"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,16,82,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="61,97,90,170,85,171,61,102"/>
+<area shape="rect" id="Node000004" href="$class_i_combat_interface.html" title=" " alt="" coords="106,5,270,96"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="188,108,190,144,185,144,187,114"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="294,16,441,85"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="345,101,290,227,285,225,347,96"/>
+</map>

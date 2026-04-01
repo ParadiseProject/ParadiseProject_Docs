@@ -1,0 +1,5 @@
+<map id="UParadiseSquadMainWidget::OnEnterSquadUI" name="UParadiseSquadMainWidget::OnEnterSquadUI">
+<area shape="rect" id="Node000001" title="로비에서 편성 버튼을 눌러 진입할 때 매번 호출해야 하는 함수!" alt="" coords="5,5,194,48"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_squad_main_widget.html#a860e5c754d0aab42777e0063e41f69e4" title="패널의 상태를 초기화합니다. (뒤로가기 후 재진입 시 호출)" alt="" coords="242,5,430,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,24,229,26,224,27,194,29"/>
+</map>

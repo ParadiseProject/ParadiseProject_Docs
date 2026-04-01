@@ -1,0 +1,7 @@
+<map id="UInventorySystem::AddCharacter" name="UInventorySystem::AddCharacter">
+<area shape="rect" id="Node000001" title="영웅을 획득하는 함수" alt="" coords="488,13,706,40"/>
+<area shape="rect" id="Node000002" href="$class_a_lobby_player_controller.html#ac2fd3a7bd4873481e34a310f86bec2a4" title="가챠 박스 연출이 끝나고 결과창을 띄워달라는 델리게이트를 받을 콜백 함수" alt="" coords="244,5,440,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="470,27,440,29,440,24,475,27"/>
+<area shape="rect" id="Node000003" href="$class_a_lobby_player_controller.html#ae75be7126491ab04a8a7b580e174a10c" title="1회 또는 10회 소환 버튼을 눌렀을 때, 본격적인 가챠 연출을 시작합니다." alt="" coords="5,5,196,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="225,27,196,29,196,24,231,26"/>
+</map>

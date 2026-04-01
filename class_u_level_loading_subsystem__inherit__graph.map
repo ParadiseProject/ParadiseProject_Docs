@@ -1,0 +1,5 @@
+<map id="ULevelLoadingSubsystem" name="ULevelLoadingSubsystem">
+<area shape="rect" id="Node000001" title="레벨 이동 간의 비동기 로딩 및 전이 맵(Transition Map) 흐름을 관리하는 서브시스템." alt="" coords="5,123,189,363"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="12,5,183,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,87,100,123,95,122,97,92"/>
+</map>

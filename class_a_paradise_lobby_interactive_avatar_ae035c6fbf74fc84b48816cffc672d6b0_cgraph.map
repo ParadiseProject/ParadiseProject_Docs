@@ -1,0 +1,8 @@
+<map id="AParadiseLobbyInteractiveAvatar::RefreshMainCharacter" name="AParadiseLobbyInteractiveAvatar::RefreshMainCharacter">
+<area shape="rect" id="Node000001" title="현재 편성된 메인 캐릭터 데이터를 읽어와 메시와 애니메이션 시퀀스를 갱신합니다." alt="" coords="5,63,204,105"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_game_instance.html#aef686533e89ef74a127adac8322b8c51" title="[템플릿] 특정 테이블에서 ID로 데이터를 찾아 해당 구조체로 반환하는 함수" alt="" coords="268,29,436,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,68,255,63,250,65,205,73"/>
+<area shape="rect" id="Node000003" href="$class_u_squad_subsystem.html#aa13bf523c0675c8e8400e8f7fe0f3f7c" title="인게임 진입 시 GameMode에서 3명의 플레이어를 한 번에 스폰하기 위해 배열 전체를 가져옵니다." alt="" coords="252,96,452,139"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="204,95,239,102,233,102,204,100"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="305,28,303,19,311,10,327,5,352,3,378,5,396,14,390,14,377,10,352,8,328,10,314,15,308,21,310,30"/>
+</map>

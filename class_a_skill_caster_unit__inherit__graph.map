@@ -1,0 +1,15 @@
+<map id="ASkillCasterUnit" name="ASkillCasterUnit">
+<area shape="rect" id="Node000001" title="평타 외에 여러 개의 액티브 스킬을 사용하는 유닛(보스, 특수 패밀리어 등)의 클래스입니다." alt="" coords="185,1445,383,1792"/>
+<area shape="rect" id="Node000002" href="$class_a_unit_base.html" title=" " alt="" coords="167,795,401,1397"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="285,1410,286,1446,281,1445,283,1415"/>
+<area shape="rect" id="Node000003" href="$class_a_character_base.html" title=" " alt="" coords="87,144,288,747"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="234,759,242,795,237,795,234,764"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,16,82,85"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="61,97,90,170,85,171,61,102"/>
+<area shape="rect" id="Node000005" href="$class_i_combat_interface.html" title=" " alt="" coords="106,5,270,96"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="188,108,190,144,185,144,188,114"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="294,16,441,85"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="329,100,302,145,291,167,285,166,297,143,331,95"/>
+<area shape="rect" id="Node000007" href="$class_i_object_pool_interface.html" title=" " alt="" coords="312,400,450,491"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="373,503,331,795,326,794,372,508"/>
+</map>

@@ -1,0 +1,6 @@
+<map id="APlayerData::GetCombatActionData" name="APlayerData::GetCombatActionData">
+<area shape="rect" id="Node000001" title="실제 전투 데이터를 조회하는 함수" alt="" coords="5,37,241,64"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_game_instance.html#aef686533e89ef74a127adac8322b8c51" title="[템플릿] 특정 테이블에서 ID로 데이터를 찾아 해당 구조체로 반환하는 함수" alt="" coords="289,29,456,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="241,48,276,51,271,51,241,53"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="326,27,323,19,331,10,348,5,372,3,399,5,417,14,411,13,398,10,372,8,349,10,334,15,329,21,330,30"/>
+</map>

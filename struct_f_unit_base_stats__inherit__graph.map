@@ -1,0 +1,13 @@
+<map id="FUnitBaseStats" name="FUnitBaseStats">
+<area shape="rect" id="Node000001" title="모든 유닛(플레이어, 몬스터, 소환수)의 공통 기초 능력치를 정의하는 부모 구조체" alt="" coords="141,123,270,341"/>
+<area shape="rect" id="Node000003" href="$struct_f_a_i_unit_stats.html" title="AI가 제어하는 유닛(몬스터, 패밀리어)이 추가로 가지는 전투 정보 구조체입니다." alt="" coords="23,411,196,565"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="160,352,141,412,136,410,158,357"/>
+<area shape="rect" id="Node000006" href="$struct_f_character_stats.html" title="플레이어 캐릭터의 &#39;성장 규칙&#39;과 &#39;고유 스킬&#39; 데이터를 정의하는 구조체" alt="" coords="220,389,386,587"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="253,352,268,390,263,389,252,358"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="152,5,259,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="206,87,208,123,203,122,205,92"/>
+<area shape="rect" id="Node000004" href="$struct_f_enemy_stats.html" title="몬스터 전용 스탯 테이블 구조체" alt="" coords="5,635,96,704"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="82,578,64,636,59,634,78,581"/>
+<area shape="rect" id="Node000005" href="$struct_f_familiar_stats.html" title="퍼밀리어 전용 스탯 테이블 구조체" alt="" coords="120,635,216,704"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="140,577,160,635,154,634,137,582"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="FCharacterAssets" name="FCharacterAssets">
+<area shape="rect" id="Node000001" title="플레이어 캐릭터 전용 리소스 (UI, 스킬 슬롯 등)" alt="" coords="137,393,283,655"/>
+<area shape="rect" id="Node000002" href="$struct_f_unit_base_assets.html" title="모든 유닛(플레이어, 몬스터, 퍼밀리어)의 공통 리소스 정의한 부모 구조체" alt="" coords="5,135,119,311"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,321,149,393,144,394,111,327"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="9,5,116,75"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="62,87,65,135,60,135,62,92"/>
+<area shape="rect" id="Node000004" href="$struct_f_combat_ability_setup.html" title="하나의 전투 행동(평타, 스킬 등)에 필요한 필수 GAS 로직 세트" alt="" coords="143,167,278,279"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="211,276,213,377,208,376,209,281"/>
+<area shape="rect" id="Node000005" href="$struct_f_character_f_x_settings.html" title="플레이어 캐릭터 전용 FX 구조체 (Character)" alt="" coords="308,124,448,321"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="368,319,351,370,326,411,296,447,293,444,322,408,346,368,365,323"/>
+</map>

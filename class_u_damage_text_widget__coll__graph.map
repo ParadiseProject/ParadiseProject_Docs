@@ -1,0 +1,5 @@
+<map id="UDamageTextWidget" name="UDamageTextWidget">
+<area shape="rect" id="Node000001" title="데미지 수치를 화면에 표시하는 UMG 위젯 클래스입니다." alt="" coords="5,123,166,341"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="41,5,131,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,87,88,123,83,122,85,92"/>
+</map>

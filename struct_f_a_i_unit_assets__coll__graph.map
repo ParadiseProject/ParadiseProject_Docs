@@ -1,0 +1,11 @@
+<map id="FAIUnitAssets" name="FAIUnitAssets">
+<area shape="rect" id="Node000001" title="AI 제어 유닛(적, 퍼밀리어) 공통 리소스" alt="" coords="154,372,266,569"/>
+<area shape="rect" id="Node000002" href="$struct_f_unit_base_assets.html" title="모든 유닛(플레이어, 몬스터, 퍼밀리어)의 공통 리소스 정의한 부모 구조체" alt="" coords="5,124,119,300"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,310,157,372,152,373,119,315"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="9,5,116,75"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="62,87,65,124,60,124,62,92"/>
+<area shape="rect" id="Node000004" href="$struct_f_a_i_unit_f_x_settings.html" title="몬스터 / 패밀리어 공통 FX 구조체" alt="" coords="144,135,277,289"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="211,287,213,356,208,355,209,291"/>
+<area shape="rect" id="Node000005" href="$struct_f_combat_ability_setup.html" title="하나의 전투 행동(평타, 스킬 등)에 필요한 필수 GAS 로직 세트" alt="" coords="300,156,435,268"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="337,266,288,349,277,368,273,364,284,347,333,270"/>
+</map>

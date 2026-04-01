@@ -1,0 +1,5 @@
+<map id="UParadiseChapterSelectWidget" name="UParadiseChapterSelectWidget">
+<area shape="rect" id="Node000001" title="로비 우측에 나타나는 챕터 선택 세로 스크롤 목록 위젯" alt="" coords="5,123,201,299"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="58,5,148,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,87,106,123,101,122,102,92"/>
+</map>

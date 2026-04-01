@@ -1,0 +1,7 @@
+<map id="AParadiseCameraManager::UpdateCameraSystem" name="AParadiseCameraManager::UpdateCameraSystem">
+<area shape="rect" id="Node000001" title="카메라 시점을 현재 상태(전멸 여부, 자동 모드 여부)에 따라 갱신합니다." alt="" coords="5,39,183,81"/>
+<area shape="rect" id="Node000002" href="$class_a_in_game_controller.html#ac9e45caaeea4128cf15f960f43b2d5ea" title="자동 전투 관리 컴포넌트를 반환합니다." alt="" coords="234,5,416,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,45,221,41,216,43,183,50"/>
+<area shape="rect" id="Node000003" href="$class_a_in_game_controller.html#a18bf96466cc8731e208839181ef16718" title="스쿼드 관리 컴포넌트를 반환합니다." alt="" coords="231,72,419,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="183,70,218,77,212,78,183,75"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="USquadSubsystem::IsPlayerAlreadyAssigned" name="USquadSubsystem::IsPlayerAlreadyAssigned">
+<area shape="rect" id="Node000001" title="중복 편성 방지 (이미 스쿼드에 있는 플레이어인지 체크)" alt="" coords="253,5,443,48"/>
+<area shape="rect" id="Node000002" href="$class_u_squad_subsystem.html#a912d68be5be2f6fb80b9f00b4e90cede" title="로비 편성 UI에서 특정 슬롯(0, 1, 2)에 플레이어를 배치할 때 호출합니다." alt="" coords="5,5,205,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="235,27,205,29,205,24,240,26"/>
+</map>

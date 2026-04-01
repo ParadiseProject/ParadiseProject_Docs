@@ -1,0 +1,5 @@
+<map id="UPartyStatusPanel" name="UPartyStatusPanel">
+<area shape="rect" id="Node000001" title="3개의 CharacterStatusWidget을 캡슐화하여 관리하며, 데이터에 따른 일괄 업데이트를 담당합니다." alt="" coords="5,123,152,235"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="34,5,124,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,87,81,123,76,122,78,92"/>
+</map>

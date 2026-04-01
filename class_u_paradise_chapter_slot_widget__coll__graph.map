@@ -1,0 +1,5 @@
+<map id="UParadiseChapterSlotWidget" name="UParadiseChapterSlotWidget">
+<area shape="rect" id="Node000001" title="챕터 리스트의 개별 슬롯 위젯 (예: 챕터 1 버튼)" alt="" coords="5,123,187,256"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="51,5,141,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,87,99,124,94,122,95,92"/>
+</map>

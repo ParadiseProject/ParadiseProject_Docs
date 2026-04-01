@@ -1,0 +1,95 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,1013,106,1040"/>
+<area shape="rect" id="Node000001" href="$class_u_action_control_panel.html" title="우측 하단 전투 컨트롤러 레이아웃입니다. 개별 슬롯 및 버튼의 상태를 데이터에 따라 관리합니다." alt="" coords="194,5,337,32"/>
+<area shape="poly" id="edge127_Node000000_Node000001" title=" " alt="" coords="55,997,63,793,81,490,94,337,109,202,129,99,140,64,152,42,170,28,195,19,192,24,173,32,156,46,144,66,134,100,115,203,99,337,86,490,68,794,60,998"/>
+<area shape="rect" id="Node000002" href="$class_u_character_status_widget.html" title="캐릭터의 상태 정보를 시각화하며, GAS 어트리뷰트와 실시간으로 연동됩니다." alt="" coords="182,56,349,83"/>
+<area shape="poly" id="edge128_Node000000_Node000002" title=" " alt="" coords="55,997,64,803,82,516,95,371,111,243,130,147,140,114,152,93,165,82,183,74,180,78,168,86,156,96,145,116,135,148,116,244,101,372,88,516,69,803,61,998"/>
+<area shape="rect" id="Node000003" href="$class_u_damage_text_widget.html" title="데미지 수치를 화면에 표시하는 UMG 위젯 클래스입니다." alt="" coords="192,107,338,133"/>
+<area shape="poly" id="edge129_Node000000_Node000003" title=" " alt="" coords="55,998,65,813,84,542,97,406,112,286,131,194,141,163,152,144,170,129,193,121,190,126,172,134,156,147,146,165,136,196,118,286,102,406,89,543,70,814,61,998"/>
+<area shape="rect" id="Node000004" href="$class_u_familiar_reward_popup_widget.html" title="초회 3별 클리어 시 지급되는 퍼밀리어 보상 연출 위젯" alt="" coords="165,157,366,184"/>
+<area shape="poly" id="edge130_Node000000_Node000004" title=" " alt="" coords="56,998,66,822,85,567,99,439,114,327,132,242,141,212,152,194,169,182,166,187,156,198,146,215,137,243,119,328,104,440,91,568,71,822,61,998"/>
+<area shape="rect" id="Node000005" href="$class_u_game_result_widget_base.html" title="게임 결과 팝업(승리/패배)의 공통 기능을 담당하는 최상위 부모 클래스." alt="" coords="178,208,353,235"/>
+<area shape="poly" id="edge131_Node000000_Node000005" title=" " alt="" coords="54,998,53,843,63,617,75,500,92,393,118,305,133,271,152,245,179,228,176,232,156,249,138,274,123,307,98,395,80,501,68,617,59,843,59,998"/>
+<area shape="rect" id="Node000008" href="$class_u_game_timer_widget.html" title="인게임 남은 시간을 표시하는 위젯 (뷰 전담)" alt="" coords="195,259,336,285"/>
+<area shape="poly" id="edge134_Node000000_Node000008" title=" " alt="" coords="54,997,55,851,66,641,78,532,95,433,120,352,135,320,152,295,171,281,196,273,193,277,174,285,156,299,139,322,124,353,101,434,83,533,72,641,60,851,59,998"/>
+<area shape="rect" id="Node000009" href="$class_u_home_base_h_p_widget.html" title="홈베이스 체력바 위젯. GAS 델리게이트로 실시간 갱신합니다." alt="" coords="187,309,344,336"/>
+<area shape="poly" id="edge135_Node000000_Node000009" title=" " alt="" coords="54,998,57,861,69,666,81,565,98,473,121,398,136,369,152,346,168,334,189,326,185,330,170,338,156,350,140,371,126,400,104,475,87,566,75,666,62,861,59,998"/>
+<area shape="rect" id="Node000010" href="$class_u_loading_widget.html" title="비동기 로딩 진행률을 시각적으로 표시하는 위젯 클래스." alt="" coords="207,360,324,387"/>
+<area shape="poly" id="edge136_Node000000_Node000010" title=" " alt="" coords="54,998,59,870,72,690,85,597,101,513,123,444,137,417,152,397,177,380,208,372,205,376,179,384,156,401,141,420,128,446,107,515,90,598,78,690,64,870,60,998"/>
+<area shape="rect" id="Node000011" href="$class_u_paradise_chapter_select_widget.html" title="로비 우측에 나타나는 챕터 선택 세로 스크롤 목록 위젯" alt="" coords="162,411,368,437"/>
+<area shape="poly" id="edge137_Node000000_Node000011" title=" " alt="" coords="55,998,61,879,76,714,88,630,104,554,125,491,138,466,152,447,170,435,167,440,156,451,142,469,130,493,110,555,93,631,81,715,66,880,60,998"/>
+<area shape="rect" id="Node000012" href="$class_u_paradise_chapter_slot_widget.html" title="챕터 리스트의 개별 슬롯 위젯 (예: 챕터 1 버튼)" alt="" coords="169,461,362,488"/>
+<area shape="poly" id="edge138_Node000000_Node000012" title=" " alt="" coords="55,998,63,888,79,739,92,663,108,594,127,537,152,498,170,486,168,491,156,502,132,539,113,595,97,664,84,740,68,889,61,998"/>
+<area shape="rect" id="Node000013" href="$class_u_paradise_codex_main_widget.html" title="수집형 도감(Codex)의 메인 UI를 담당하는 위젯" alt="" coords="171,512,360,539"/>
+<area shape="poly" id="edge139_Node000000_Node000013" title=" " alt="" coords="56,998,65,898,82,763,95,696,111,634,129,583,152,549,171,536,169,541,156,552,134,586,116,636,100,697,88,764,70,898,61,998"/>
+<area shape="rect" id="Node000014" href="$class_u_paradise_enemy_icon_widget.html" title="스테이지 상세 정보창에 표시되는 개별 적(Enemy) 아이콘 뷰 위젯" alt="" coords="171,563,360,589"/>
+<area shape="poly" id="edge140_Node000000_Node000014" title=" " alt="" coords="57,998,67,908,86,788,114,674,131,630,152,599,171,587,169,591,156,603,136,632,119,676,91,789,72,908,62,998"/>
+<area shape="rect" id="Node000015" href="$class_u_paradise_enhance_detail_widget.html" title="강화/돌파 대상의 상세 정보를 표시하는 순수 View 위젯" alt="" coords="161,613,370,640"/>
+<area shape="poly" id="edge141_Node000000_Node000015" title=" " alt="" coords="58,998,70,917,89,813,117,715,133,676,152,650,171,638,168,643,156,654,138,679,122,716,95,814,75,918,63,998"/>
+<area shape="rect" id="Node000016" href="$class_u_paradise_enhance_popup_widget.html" title="강화/돌파 시스템의 최상위 중재자 위젯" alt="" coords="160,664,371,691"/>
+<area shape="poly" id="edge142_Node000000_Node000016" title=" " alt="" coords="54,998,57,936,71,856,83,814,100,772,123,734,152,701,171,689,169,693,155,705,127,737,105,775,88,815,76,857,63,936,59,998"/>
+<area shape="rect" id="Node000017" href="$class_u_paradise_gacha_result_slot_widget.html" title="10연차 결과창의 슬롯 하나를 담당하는 위젯" alt="" coords="175,715,356,757"/>
+<area shape="poly" id="edge143_Node000000_Node000017" title=" " alt="" coords="57,998,65,948,81,886,109,823,129,793,152,767,176,753,173,757,155,771,133,797,114,825,86,888,70,949,62,998"/>
+<area shape="rect" id="Node000018" href="$class_u_paradise_gacha_result_widget.html" title="가챠 연출이 모두 끝난 후 결과를 보여주는 최종 결과창" alt="" coords="166,781,365,808"/>
+<area shape="poly" id="edge144_Node000000_Node000018" title=" " alt="" coords="59,998,70,957,88,908,114,859,132,837,152,818,174,806,171,811,155,822,136,841,119,862,93,910,75,958,65,998"/>
+<area shape="rect" id="Node000019" href="$class_u_paradise_item_slot.html" title=" " alt="" coords="200,832,331,859"/>
+<area shape="poly" id="edge145_Node000000_Node000019" title=" " alt="" coords="64,998,77,967,96,932,121,897,152,869,174,856,201,849,197,853,176,861,155,873,125,901,101,935,82,969,69,999"/>
+<area shape="rect" id="Node000024" href="$class_u_paradise_lobby_h_u_d_widget.html" title="로비 UI의 최상위 컨테이너 (View)." alt="" coords="171,883,360,909"/>
+<area shape="poly" id="edge150_Node000000_Node000024" title=" " alt="" coords="71,999,106,957,128,936,152,919,181,908,178,912,155,924,131,941,110,961,76,1001"/>
+<area shape="rect" id="Node000025" href="$class_u_paradise_lobby_menu_panel_widget.html" title="로비 중앙 우측에 배치되는 메인 메뉴 버튼 그룹 위젯." alt="" coords="154,933,377,960"/>
+<area shape="poly" id="edge151_Node000000_Node000025" title=" " alt="" coords="88,1003,153,970,192,958,188,963,155,974,92,1006"/>
+<area shape="rect" id="Node000026" href="$class_u_paradise_lobby_top_bar_widget.html" title="로비 상단의 재화 정보 및 시스템 메뉴(설정, 나가기)를 표시하는 위젯." alt="" coords="166,984,365,1011"/>
+<area shape="poly" id="edge152_Node000000_Node000026" title=" " alt="" coords="119,1016,167,1009,163,1013,123,1020"/>
+<area shape="rect" id="Node000027" href="$class_u_paradise_resource_warning_widget.html" title="재화(골드, 에테르, 조각 등) 부족 시 표시되는 범용 경고 팝업 (View)" alt="" coords="173,1035,358,1077"/>
+<area shape="poly" id="edge153_Node000000_Node000027" title=" " alt="" coords="119,1034,174,1041,170,1045,122,1038"/>
+<area shape="rect" id="Node000028" href="$class_u_paradise_squad_detail_widget.html" title="편성 화면 좌측 하단 상세 정보 패널. 상태에 따라 교체/장비 버튼 또는 확인/취소 버튼을 표시함." alt="" coords="168,1101,362,1128"/>
+<area shape="poly" id="edge154_Node000000_Node000028" title=" " alt="" coords="85,1047,119,1068,155,1087,190,1099,185,1102,153,1092,116,1073,87,1052"/>
+<area shape="rect" id="Node000029" href="$class_u_paradise_squad_formation_widget.html" title="좌측 상단 편성 슬롯(메인/서브/유닛)을 관리하는 뷰 위젯" alt="" coords="156,1152,374,1179"/>
+<area shape="poly" id="edge155_Node000000_Node000029" title=" " alt="" coords="72,1051,108,1097,130,1119,155,1138,180,1150,176,1153,152,1142,127,1123,104,1100,73,1056"/>
+<area shape="rect" id="Node000030" href="$class_u_paradise_squad_inventory_widget.html" title="우측 인벤토리 리스트를 담당하는 뷰(View) 위젯" alt="" coords="158,1203,372,1229"/>
+<area shape="poly" id="edge156_Node000000_Node000030" title=" " alt="" coords="65,1052,81,1086,99,1122,124,1158,155,1189,176,1201,172,1203,152,1193,120,1162,95,1125,76,1088,66,1057"/>
+<area shape="rect" id="Node000031" href="$class_u_paradise_squad_main_widget.html" title="편성(Squad) 시스템의 메인 컨트롤러 (Mediator Pattern) 위젯" alt="" coords="171,1253,360,1280"/>
+<area shape="poly" id="edge157_Node000000_Node000031" title=" " alt="" coords="61,1052,74,1096,91,1146,118,1197,135,1220,155,1239,175,1252,170,1254,152,1243,131,1223,113,1200,86,1149,69,1098,62,1058"/>
+<area shape="rect" id="Node000032" href="$class_u_paradise_squad_slot.html" title="편성 화면(좌측)에 배치되는 개별 슬롯 (메인/서브/유닛 공용)" alt="" coords="194,1304,336,1331"/>
+<area shape="poly" id="edge158_Node000000_Node000032" title=" " alt="" coords="59,1052,68,1106,84,1170,112,1235,131,1264,155,1290,174,1302,196,1311,191,1313,171,1307,152,1294,127,1268,107,1237,79,1171,63,1107,59,1058"/>
+<area shape="rect" id="Node000033" href="$class_u_paradise_stage_detail_widget.html" title="스테이지 진입 전 상세 정보 팝업 (스쿼드 확인, 적 정보 표기, 진입 제어)" alt="" coords="170,1355,361,1381"/>
+<area shape="poly" id="edge159_Node000000_Node000033" title=" " alt="" coords="57,1053,63,1116,77,1193,89,1233,106,1273,128,1309,155,1341,172,1353,168,1355,152,1345,123,1312,101,1275,84,1235,72,1194,58,1116,57,1058"/>
+<area shape="rect" id="Node000034" href="$class_u_paradise_stage_node_widget.html" title=" " alt="" coords="171,1405,360,1432"/>
+<area shape="poly" id="edge160_Node000000_Node000034" title=" " alt="" coords="60,1053,75,1134,95,1235,122,1330,138,1367,156,1391,173,1405,168,1407,152,1395,134,1370,117,1332,90,1236,70,1135,61,1058"/>
+<area shape="rect" id="Node000035" href="$class_u_paradise_stage_select_widget.html" title="스테이지 선택 화면 메인 위젯." alt="" coords="168,1456,362,1483"/>
+<area shape="poly" id="edge161_Node000000_Node000035" title=" " alt="" coords="60,1053,73,1144,92,1261,119,1371,136,1414,156,1442,172,1455,167,1457,152,1446,132,1416,114,1373,86,1262,68,1145,60,1058"/>
+<area shape="rect" id="Node000036" href="$class_u_paradise_summon_panel.html" title="소환 시스템의 각 탭(캐릭터, 장비 등) 안에 들어갈 컨텐츠 위젯의 기저 클래스" alt="" coords="182,1507,349,1533"/>
+<area shape="poly" id="edge162_Node000000_Node000036" title=" " alt="" coords="59,1053,70,1154,88,1285,101,1352,116,1411,134,1460,156,1493,184,1511,179,1513,152,1497,130,1463,111,1413,96,1353,83,1286,65,1154,59,1058"/>
+<area shape="rect" id="Node000037" href="$class_u_paradise_summon_popup.html" title="소환 시스템의 메인 팝업 위젯" alt="" coords="180,1557,351,1584"/>
+<area shape="poly" id="edge163_Node000000_Node000037" title=" " alt="" coords="58,1053,68,1163,85,1310,97,1384,113,1452,133,1507,156,1543,182,1561,177,1563,152,1547,128,1509,108,1453,92,1385,80,1311,63,1164,58,1058"/>
+<area shape="rect" id="Node000038" href="$class_u_party_status_panel.html" title="3개의 CharacterStatusWidget을 캡슐화하여 관리하며, 데이터에 따른 일괄 업데이트를 담당합니다." alt="" coords="199,1608,332,1635"/>
+<area shape="poly" id="edge164_Node000000_Node000038" title=" " alt="" coords="58,1053,66,1173,82,1335,94,1417,110,1492,131,1553,143,1577,156,1594,175,1608,200,1618,196,1620,173,1613,152,1598,138,1579,126,1555,105,1493,89,1418,76,1335,61,1173,58,1058"/>
+<area shape="rect" id="Node000039" href="$class_u_result_character_panel_widget.html" title="결과 화면에서 여러 캐릭터 슬롯(Slot)들을 관리하고 배치하는 컨테이너 위젯." alt="" coords="165,1659,366,1685"/>
+<area shape="poly" id="edge165_Node000000_Node000039" title=" " alt="" coords="57,1053,64,1183,78,1360,91,1450,107,1532,129,1600,141,1625,156,1645,170,1657,165,1659,152,1649,137,1628,124,1602,102,1534,85,1451,73,1360,59,1183,57,1059"/>
+<area shape="rect" id="Node000040" href="$class_u_result_character_slot_widget.html" title="승리 화면에서 개별 캐릭터 1명의 정보를 표시하는 위젯." alt="" coords="170,1709,360,1736"/>
+<area shape="poly" id="edge166_Node000000_Node000040" title=" " alt="" coords="57,1053,63,1191,75,1384,87,1483,104,1572,127,1646,140,1674,156,1695,172,1709,167,1711,152,1699,136,1677,122,1648,99,1574,82,1483,70,1384,57,1192,57,1058"/>
+<area shape="rect" id="Node000041" href="$class_u_settings_popup_widget.html" title="인게임 설정 팝업 위젯입니다." alt="" coords="187,1760,344,1787"/>
+<area shape="poly" id="edge167_Node000000_Node000041" title=" " alt="" coords="57,1053,61,1200,72,1408,84,1515,101,1612,125,1692,139,1723,156,1746,170,1758,189,1767,184,1769,167,1762,152,1750,135,1726,120,1694,96,1614,78,1516,67,1409,55,1200,56,1058"/>
+<area shape="rect" id="Node000042" href="$class_u_skill_slot_widget.html" title="개별 스킬의 아이콘 표시 및 쿨타임 오버레이 로직을 전담합니다. 캐릭터 태그 시 상위 패널에 의해 데이터가 재설정됩니다." alt="" coords="205,1811,326,1837"/>
+<area shape="poly" id="edge168_Node000000_Node000042" title=" " alt="" coords="56,1053,59,1209,69,1432,80,1547,98,1652,123,1739,138,1772,156,1797,178,1813,207,1822,202,1824,176,1818,152,1801,134,1775,118,1741,93,1654,75,1548,64,1433,54,1209,56,1058"/>
+<area shape="rect" id="Node000043" href="$class_u_summon_control_panel.html" title="하단 중앙에 배치되는 소환수 슬롯들의 컨테이너입니다." alt="" coords="186,1861,344,1888"/>
+<area shape="poly" id="edge169_Node000000_Node000043" title=" " alt="" coords="58,1053,71,1230,91,1482,104,1608,120,1719,137,1803,146,1831,156,1848,170,1859,188,1869,183,1870,167,1864,152,1851,141,1833,132,1804,114,1720,99,1609,86,1482,66,1230,58,1058"/>
+<area shape="rect" id="Node000044" href="$class_u_summon_cost_widget.html" title="소환에 필요한 코스트(자원)의 상태를 실시간으로 표시하는 위젯입니다." alt="" coords="189,1912,342,1939"/>
+<area shape="poly" id="edge170_Node000000_Node000044" title=" " alt="" coords="58,1053,70,1239,89,1507,102,1642,118,1761,136,1850,146,1880,156,1898,171,1911,192,1921,186,1922,168,1915,152,1902,141,1883,131,1852,113,1762,97,1643,84,1508,65,1240,58,1058"/>
+<area shape="rect" id="Node000045" href="$class_u_summon_slot_widget.html" title="소환 패널의 개별 슬롯 UI (View)" alt="" coords="192,1963,339,1989"/>
+<area shape="poly" id="edge171_Node000000_Node000045" title=" " alt="" coords="58,1053,69,1248,88,1533,101,1676,116,1802,135,1898,145,1930,156,1949,172,1962,194,1972,189,1973,169,1967,152,1952,140,1932,130,1899,111,1803,95,1677,82,1533,64,1249,58,1058"/>
+<area shape="rect" id="Node000046" href="$class_u_virtual_joystick_widget.html" title="모바일 캐릭터 이동을 위한 가상 조이스틱 위젯입니다." alt="" coords="186,2013,344,2040"/>
+<area shape="poly" id="edge172_Node000000_Node000046" title=" " alt="" coords="58,1053,68,1258,86,1559,99,1710,115,1844,134,1945,145,1979,156,2000,170,2011,189,2022,183,2021,167,2016,152,2003,140,1981,129,1947,110,1845,94,1711,81,1559,63,1258,58,1058"/>
+<area shape="rect" id="Node000006" href="$class_u_defeat_popup_widget.html" title="게임 패배 시 표시되는 팝업 위젯." alt="" coords="434,183,583,209"/>
+<area shape="poly" id="edge132_Node000005_Node000006" title=" " alt="" coords="367,209,436,202,432,206,370,213"/>
+<area shape="rect" id="Node000007" href="$class_u_victory_popup_widget.html" title="게임 승리 시 표시되는 팝업 위젯." alt="" coords="434,233,584,260"/>
+<area shape="poly" id="edge133_Node000005_Node000007" title=" " alt="" coords="367,230,435,237,431,240,370,234"/>
+<area shape="rect" id="Node000020" href="$class_u_paradise_character_slot.html" title="캐릭터 전용 인벤토리 슬롯 위젯" alt="" coords="428,756,590,783"/>
+<area shape="poly" id="edge146_Node000019_Node000020" title=" " alt="" coords="344,828,376,818,400,805,424,792,459,781,455,785,426,797,402,810,378,822,348,832"/>
+<area shape="rect" id="Node000021" href="$class_u_paradise_equipment_slot.html" title="무기 및 방어구 전용 인벤토리 슬롯 위젯" alt="" coords="425,807,592,833"/>
+<area shape="poly" id="edge147_Node000019_Node000021" title=" " alt="" coords="345,835,426,827,423,830,348,839"/>
+<area shape="rect" id="Node000022" href="$class_u_paradise_misc_slot.html" title="재료, 소모품, 재화 등을 표시하는 기타 아이템 전용 슬롯 위젯" alt="" coords="442,857,575,884"/>
+<area shape="poly" id="edge148_Node000019_Node000022" title=" " alt="" coords="345,851,444,862,439,865,348,856"/>
+<area shape="rect" id="Node000023" href="$class_u_paradise_unit_slot.html" title="유닛/퍼밀리어 전용 인벤토리 슬롯 위젯" alt="" coords="444,908,573,935"/>
+<area shape="poly" id="edge149_Node000019_Node000023" title=" " alt="" coords="345,859,378,868,402,881,426,894,459,906,454,909,424,898,400,885,376,873,347,863"/>
+</map>

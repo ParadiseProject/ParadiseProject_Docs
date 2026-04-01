@@ -1,0 +1,13 @@
+<map id="UParadiseItemSlot" name="UParadiseItemSlot">
+<area shape="rect" id="Node000001" title=" " alt="" coords="251,123,432,555"/>
+<area shape="rect" id="Node000003" href="$class_u_paradise_character_slot.html" title="캐릭터 전용 인벤토리 슬롯 위젯" alt="" coords="5,603,157,672"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="243,455,112,605,108,601,239,453"/>
+<area shape="rect" id="Node000004" href="$class_u_paradise_equipment_slot.html" title="무기 및 방어구 전용 인벤토리 슬롯 위젯" alt="" coords="182,603,338,672"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="280,567,271,605,267,601,276,571"/>
+<area shape="rect" id="Node000005" href="$class_u_paradise_misc_slot.html" title="재료, 소모품, 재화 등을 표시하는 기타 아이템 전용 슬롯 위젯" alt="" coords="362,603,485,672"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="407,567,417,604,412,602,404,571"/>
+<area shape="rect" id="Node000006" href="$class_u_paradise_unit_slot.html" title="유닛/퍼밀리어 전용 인벤토리 슬롯 위젯" alt="" coords="510,603,628,672"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="442,467,547,603,541,603,439,472"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="296,5,386,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="342,87,344,124,339,123,340,92"/>
+</map>

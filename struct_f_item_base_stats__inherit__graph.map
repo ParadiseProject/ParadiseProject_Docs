@@ -1,0 +1,9 @@
+<map id="FItemBaseStats" name="FItemBaseStats">
+<area shape="rect" id="Node000001" title="아이템의 수치(Data)와 로직적인 속성을 담당하는 최상위 부모 구조체입니다." alt="" coords="88,123,198,299"/>
+<area shape="rect" id="Node000003" href="$struct_f_armor_stats.html" title="방어구 전용 수치 데이터 구조체" alt="" coords="5,357,115,512"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="107,310,91,358,86,356,104,315"/>
+<area shape="rect" id="Node000004" href="$struct_f_weapon_stats.html" title="무기 전용 수치 데이터 구조체" alt="" coords="139,347,312,523"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="181,310,196,347,191,347,180,315"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="90,5,196,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,87,146,123,140,123,143,92"/>
+</map>

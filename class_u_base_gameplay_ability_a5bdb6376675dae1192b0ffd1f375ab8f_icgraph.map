@@ -1,0 +1,12 @@
+<map id="UBaseGameplayAbility::EndAbility" name="UBaseGameplayAbility::EndAbility">
+<area shape="rect" id="Node000001" title="어빌리티 종료 시 캐릭터의 스킬 시전 상태를 초기화(&#45;1)합니다." alt="" coords="695,35,852,77"/>
+<area shape="rect" id="Node000002" href="$class_u_area_action_base.html#a4b8eebe1404f39d0bf1f21c0511dceb9" title="어빌리티 실행 진입점." alt="" coords="5,5,187,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="679,55,187,33,187,28,680,49"/>
+<area shape="rect" id="Node000003" href="$class_u_base_gameplay_ability.html#a05e93f10b0508f2f152b2ce40a8b8b43" title="몽타주 재생이 끝났거나, 중단되었을 때 호출됩니다. 어빌리티를 종료(EndAbility)시킵니다." alt="" coords="488,64,647,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="682,69,648,77,648,71,677,70"/>
+<area shape="rect" id="Node000004" href="$class_u_base_gameplay_ability.html#a01974cc4dd8a8cc098cad4a743ec780d" title="몽타주를 재생하고 종료 콜백(OnMontageCompleted)을 자동으로 연결해주는 헬퍼 함수" alt="" coords="235,64,440,107"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="470,85,440,88,440,83,475,85"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="229,60,187,51,187,46,235,59"/>
+<area shape="rect" id="Node000005" href="$class_u_projectile_attack_base.html#a77e8cd88f9a1e808d2947e056cc4abb5" title="어빌리티 시작 시 캐릭터에게 현재 사용 중인 스킬 인덱스를 알립니다." alt="" coords="19,72,173,115"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="217,90,173,93,173,88,222,89"/>
+</map>

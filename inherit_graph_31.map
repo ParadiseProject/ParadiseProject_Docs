@@ -1,0 +1,29 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_i_paradise_save_interface.html" title=" " alt="" coords="18,107,175,133"/>
+<area shape="rect" id="Node000001" href="$class_u_economy_subsystem.html" title="게임 내 모든 재화(화폐)의 획득, 소모, 보유량 조회를 전담하는 경제 매니저 클래스입니다." alt="" coords="262,56,414,83"/>
+<area shape="poly" id="edge67_Node000000_Node000001" title=" " alt="" coords="177,101,273,81,269,85,180,105"/>
+<area shape="rect" id="Node000005" href="$class_u_gacha_subsystem.html" title="가챠 확률 계산 및 천장(Pity), 중복 조각 변환 로직을 전담하는 백엔드 코어" alt="" coords="271,107,406,133"/>
+<area shape="poly" id="edge68_Node000000_Node000005" title=" " alt="" coords="190,118,272,118,268,122,192,122"/>
+<area shape="rect" id="Node000008" href="$class_u_inventory_system.html" title="플레이어(지휘관)의 자산(영웅, 병사, 장비)을 관리하는 컴포넌트" alt="" coords="273,157,404,184"/>
+<area shape="poly" id="edge69_Node000000_Node000008" title=" " alt="" coords="178,135,275,156,271,159,179,140"/>
+<area shape="rect" id="Node000010" href="$class_u_squad_subsystem.html" title="로비 편성 UI와 인게임(3인 플레이어 스폰 및 스위칭) 사이의 데이터를 관리하는 서브시스템" alt="" coords="271,208,406,235"/>
+<area shape="poly" id="edge70_Node000000_Node000010" title=" " alt="" coords="131,139,181,167,237,194,273,207,268,208,235,198,179,172,132,144"/>
+<area shape="rect" id="Node000011" href="$class_u_stage_subsystem.html" title=" " alt="" coords="273,5,404,32"/>
+<area shape="poly" id="edge71_Node000000_Node000011" title=" " alt="" coords="130,96,179,68,235,42,274,30,270,34,237,46,181,73,134,100"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,233,188,260"/>
+<area shape="poly" id="edge74_Node000002_Node000001" title=" " alt="" coords="117,220,234,93,264,81,260,85,237,97,122,224"/>
+<area shape="poly" id="edge75_Node000002_Node000005" title=" " alt="" coords="121,221,172,181,235,143,272,131,268,134,237,148,175,185,125,225"/>
+<area shape="poly" id="edge78_Node000002_Node000008" title=" " alt="" coords="145,225,235,193,279,183,275,186,236,199,148,229"/>
+<area shape="poly" id="edge80_Node000002_Node000010" title=" " alt="" coords="202,233,273,227,268,230,204,238"/>
+<area shape="poly" id="edge81_Node000002_Node000011" title=" " alt="" coords="120,221,153,186,185,144,199,116,205,90,213,66,234,42,252,31,274,24,270,28,254,35,237,46,218,69,210,92,204,117,190,147,157,189,125,224"/>
+<area shape="rect" id="Node000003" href="$class_u_audio_management_subsystem.html" title="게임 내 배경음(BGM)의 재생 및 흐름을 전담 관리하는 시스템입니다." alt="" coords="236,259,441,285"/>
+<area shape="poly" id="edge72_Node000002_Node000003" title=" " alt="" coords="202,255,238,260,233,262,204,260"/>
+<area shape="rect" id="Node000004" href="$class_u_audio_settings_subsystem.html" title="오디오 설정을 RAM에서 관리하고 디스크 저장/로드를 담당하는 서브시스템입니다." alt="" coords="249,309,428,336"/>
+<area shape="poly" id="edge73_Node000002_Node000004" title=" " alt="" coords="147,263,236,295,279,308,274,309,235,300,147,269"/>
+<area shape="rect" id="Node000006" href="$class_u_graphics_settings_subsystem.html" title=" " alt="" coords="240,360,437,387"/>
+<area shape="poly" id="edge76_Node000002_Node000006" title=" " alt="" coords="124,268,175,308,237,346,269,359,263,360,235,350,172,312,123,273"/>
+<area shape="rect" id="Node000007" href="$class_u_growth_subsystem.html" title="캐릭터 레벨업, 각성(돌파), 장비 강화 등 &#39;성장 로직&#39;을 전담하는 시스템" alt="" coords="269,411,408,437"/>
+<area shape="poly" id="edge77_Node000002_Node000007" title=" " alt="" coords="115,271,166,335,199,368,237,396,271,413,266,413,234,401,196,372,162,339,114,276"/>
+<area shape="rect" id="Node000009" href="$class_u_level_loading_subsystem.html" title="레벨 이동 간의 비동기 로딩 및 전이 맵(Transition Map) 흐름을 관리하는 서브시스템." alt="" coords="252,461,425,488"/>
+<area shape="poly" id="edge79_Node000002_Node000009" title=" " alt="" coords="109,272,130,313,157,360,193,407,237,447,260,461,254,460,234,452,189,411,153,363,125,315,108,277"/>
+</map>

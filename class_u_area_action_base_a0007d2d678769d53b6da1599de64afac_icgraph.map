@@ -1,0 +1,5 @@
+<map id="UAreaActionBase::OnGameplayEventReceived" name="UAreaActionBase::OnGameplayEventReceived">
+<area shape="rect" id="Node000001" title="WaitGameplayEvent 태스크에서 이벤트(타격)가 감지되었을 때 호출됩니다." alt="" coords="235,5,444,48"/>
+<area shape="rect" id="Node000002" href="$class_u_area_action_base.html#a4b8eebe1404f39d0bf1f21c0511dceb9" title="어빌리티 실행 진입점." alt="" coords="5,5,187,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="216,27,187,29,187,24,222,26"/>
+</map>

@@ -1,0 +1,54 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="252,360,314,387"/>
+<area shape="rect" id="Node000001" href="$class_a_damage_text_actor.html" title="데미지 숫자를 3D 월드에 표시하는 풀링 가능한 액터입니다." alt="" coords="440,157,576,184"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="293,345,309,310,333,269,363,228,402,194,442,178,438,181,404,198,367,232,337,272,314,312,297,347"/>
+<area shape="rect" id="Node000016" href="$class_a_familiar_spawner.html" title=" " alt="" coords="444,309,572,336"/>
+<area shape="poly" id="edge2_Node000000_Node000016" title=" " alt="" coords="328,361,448,335,443,338,330,366"/>
+<area shape="rect" id="Node000017" href="$class_a_lobby_setup_actor.html" title="로비 레벨에 배치되어, 레벨 내 주요 오브젝트(카메라 등)의 참조를 들고 있는 액터." alt="" coords="443,360,573,387"/>
+<area shape="poly" id="edge3_Node000000_Node000017" title=" " alt="" coords="328,371,445,372,440,375,329,376"/>
+<area shape="rect" id="Node000018" href="$class_a_paradise_gacha_box_actor.html" title="가챠(소환) 연출을 전담하는 박스 액터" alt="" coords="422,411,595,437"/>
+<area shape="poly" id="edge4_Node000000_Node000018" title=" " alt="" coords="328,381,448,409,443,411,329,386"/>
+<area shape="rect" id="Node000019" href="$class_a_paradise_gacha_item_actor.html" title="오버워치 스타일 가챠 연출에서 튀어나오는 개별 아이템 액터" alt="" coords="420,461,596,488"/>
+<area shape="poly" id="edge5_Node000000_Node000019" title=" " alt="" coords="328,383,356,396,372,410,381,423,390,435,404,447,431,460,426,461,402,452,386,439,377,426,368,413,354,401,328,388"/>
+<area shape="rect" id="Node000020" href="$class_a_paradise_lobby_character_visual.html" title="로비 및 편성창에서 캐릭터의 외형만 보여주기 위한 초경량 마네킹 액터 (Dumb View)" alt="" coords="404,512,613,539"/>
+<area shape="poly" id="edge6_Node000000_Node000020" title=" " alt="" coords="328,381,357,397,368,410,375,423,381,449,387,475,393,486,405,498,424,511,419,511,401,502,389,490,382,477,376,451,370,425,364,413,353,401,329,386"/>
+<area shape="rect" id="Node000021" href="$class_a_paradise_lobby_interactive_avatar.html" title="로비 화면에서 메인 캐릭터를 표시하고, 상호작용(터치) 시 스플라인을 따라 이동하는 뷰/컨트롤러 클래스" alt="" coords="420,563,597,605"/>
+<area shape="poly" id="edge7_Node000000_Node000021" title=" " alt="" coords="329,380,357,397,371,417,379,436,381,475,384,512,391,531,405,549,422,563,417,563,401,553,386,533,379,513,376,475,374,437,367,419,353,401,329,385"/>
+<area shape="rect" id="Node000022" href="$class_a_paradise_map_environment_actor.html" title="로비/스테이지 선택 화면의 3D 맵 배경(지도 널빤지)을 전담하는 액터입니다." alt="" coords="403,629,613,656"/>
+<area shape="poly" id="edge8_Node000000_Node000022" title=" " alt="" coords="328,379,344,386,357,397,376,426,383,454,383,482,380,510,377,537,378,563,386,589,405,615,421,629,415,628,401,619,381,592,373,564,372,536,375,509,378,482,378,455,371,428,353,400,341,391,329,384"/>
+<area shape="rect" id="Node000023" href="$class_a_paradise_squad_scene_manager.html" title="편성창 3D 디오라마를 관리하는 스튜디오 매니저 (Controller)" alt="" coords="406,680,611,707"/>
+<area shape="poly" id="edge9_Node000000_Node000023" title=" " alt="" coords="328,379,344,386,357,397,379,432,387,467,385,502,380,535,375,569,374,601,383,634,405,666,420,680,415,679,401,670,378,636,369,602,369,568,375,534,380,501,381,468,374,434,353,400,341,391,329,384"/>
+<area shape="rect" id="Node000003" href="$class_a_projectile_base.html" title=" " alt="" coords="451,107,565,133"/>
+<area shape="poly" id="edge10_Node000000_Node000003" title=" " alt="" coords="288,344,302,300,324,245,357,190,378,165,401,143,425,130,453,123,449,126,427,135,405,147,382,169,361,193,329,248,307,302,293,346"/>
+<area shape="rect" id="Node000024" href="$class_a_stress_test_manager.html" title=" " alt="" coords="436,208,580,235"/>
+<area shape="poly" id="edge11_Node000000_Node000024" title=" " alt="" coords="300,345,342,294,370,267,402,244,438,231,434,234,404,249,373,271,346,297,304,349"/>
+<area shape="rect" id="Node000025" href="$class_a_unit_spawner.html" title=" " alt="" coords="456,259,561,285"/>
+<area shape="poly" id="edge12_Node000000_Node000025" title=" " alt="" coords="312,349,353,321,402,295,457,280,453,283,404,300,356,325,315,353"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="40,81,128,108"/>
+<area shape="rect" id="Node000007" href="$class_a_character_base.html" title=" " alt="" coords="224,56,342,83"/>
+<area shape="poly" id="edge13_Node000009_Node000007" title=" " alt="" coords="142,85,226,75,222,79,145,89"/>
+<area shape="rect" id="Node000008" href="$class_a_player_base.html" title=" " alt="" coords="460,5,557,32"/>
+<area shape="poly" id="edge14_Node000007_Node000008" title=" " alt="" coords="356,50,461,28,457,31,358,55"/>
+<area shape="rect" id="Node000004" href="$class_a_unit_base.html" title=" " alt="" coords="466,56,550,83"/>
+<area shape="poly" id="edge15_Node000007_Node000004" title=" " alt="" coords="356,67,468,68,463,71,358,72"/>
+<area shape="rect" id="Node000005" href="$class_a_home_base.html" title=" " alt="" coords="673,31,768,57"/>
+<area shape="poly" id="edge16_Node000004_Node000005" title=" " alt="" coords="565,60,675,48,670,51,567,65"/>
+<area shape="rect" id="Node000006" href="$class_a_skill_caster_unit.html" title="평타 외에 여러 개의 액티브 스킬을 사용하는 유닛(보스, 특수 패밀리어 등)의 클래스입니다." alt="" coords="661,81,780,108"/>
+<area shape="poly" id="edge17_Node000004_Node000006" title=" " alt="" coords="565,74,663,87,658,89,567,79"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="58,360,110,387"/>
+<area shape="rect" id="Node000013" href="$class_a_player_data.html" title=" " alt="" coords="235,411,330,437"/>
+<area shape="poly" id="edge18_Node000014_Node000013" title=" " alt="" coords="125,381,237,410,232,413,126,386"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="35,461,133,488"/>
+<area shape="rect" id="Node000011" href="$class_a_in_game_player_state.html" title="게임 세션 동안의 지휘관(Player) 상태 및 스쿼드 데이터를 관리하는 클래스" alt="" coords="211,461,355,488"/>
+<area shape="poly" id="edge19_Node000012_Node000011" title=" " alt="" coords="148,472,212,473,208,476,150,477"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="5,411,163,437"/>
+<area shape="poly" id="edge20_Node000010_Node000007" title=" " alt="" coords="159,399,161,397,184,359,193,322,191,285,185,248,178,210,176,172,185,133,209,93,226,81,223,85,213,96,190,135,181,172,183,209,190,247,196,284,198,322,189,361,165,400,163,402"/>
+<area shape="poly" id="edge22_Node000010_Node000013" title=" " alt="" coords="177,422,237,423,233,425,179,426"/>
+<area shape="poly" id="edge21_Node000010_Node000011" title=" " alt="" coords="154,439,230,459,225,462,155,444"/>
+<area shape="rect" id="Node000015" href="$class_i_combat_interface.html" title=" " alt="" coords="23,31,145,57"/>
+<area shape="poly" id="edge23_Node000015_Node000007" title=" " alt="" coords="159,51,226,60,221,63,162,56"/>
+<area shape="rect" id="Node000002" href="$class_i_object_pool_interface.html" title=" " alt="" coords="213,107,353,133"/>
+<area shape="poly" id="edge24_Node000002_Node000001" title=" " alt="" coords="360,135,448,156,443,158,361,140"/>
+<area shape="poly" id="edge25_Node000002_Node000003" title=" " alt="" coords="367,118,453,119,448,121,369,122"/>
+<area shape="poly" id="edge26_Node000002_Node000004" title=" " alt="" coords="359,100,468,77,464,80,362,105"/>
+</map>

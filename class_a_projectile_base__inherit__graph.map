@@ -1,0 +1,7 @@
+<map id="AProjectileBase" name="AProjectileBase">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,144,239,576"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="38,16,89,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,97,84,144,79,144,73,102"/>
+<area shape="rect" id="Node000003" href="$class_i_object_pool_interface.html" title=" " alt="" coords="113,5,251,96"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="172,108,167,145,162,144,170,114"/>
+</map>

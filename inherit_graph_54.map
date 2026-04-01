@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,23,188,65"/>
+<area shape="rect" id="Node000001" href="$class_u_exec_calc_combat.html" title="전투와 관련된 모든 수치 연산을 담당하는 클래스" alt="" coords="236,5,370,32"/>
+<area shape="poly" id="edge117_Node000000_Node000001" title=" " alt="" coords="202,28,238,26,233,27,203,34"/>
+<area shape="rect" id="Node000002" href="$class_u_exec_calc_heal.html" title=" " alt="" coords="245,56,360,83"/>
+<area shape="poly" id="edge118_Node000000_Node000002" title=" " alt="" coords="203,54,247,62,242,62,203,60"/>
+</map>

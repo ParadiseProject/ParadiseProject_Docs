@@ -1,0 +1,11 @@
+<map id="USquadSubsystem::GetPlayerSquad" name="USquadSubsystem::GetPlayerSquad">
+<area shape="rect" id="Node000001" title="인게임 진입 시 GameMode에서 3명의 플레이어를 한 번에 스폰하기 위해 배열 전체를 가져옵니다." alt="" coords="259,105,459,148"/>
+<area shape="rect" id="Node000002" href="$class_u_action_control_panel.html#a622ba6b821d01407efd997814bd4e3d4" title="로비 편성 데이터(SquadSubsystem)를 읽어와 태그 버튼의 얼굴 이미지를 세팅합니다." alt="" coords="36,5,180,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="297,99,210,62,180,51,179,46,212,58,302,98"/>
+<area shape="rect" id="Node000003" href="$class_u_paradise_squad_main_widget.html#a76ac7f88460539e62b75c3775508a09b" title="현재 탭에 맞는 데이터를 수집하여 인벤토리 패널을 갱신합니다." alt="" coords="14,72,202,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="241,112,203,109,202,103,246,110"/>
+<area shape="rect" id="Node000004" href="$class_a_paradise_lobby_interactive_avatar.html#ae035c6fbf74fc84b48816cffc672d6b0" title="현재 편성된 메인 캐릭터 데이터를 읽어와 메시와 애니메이션 시퀀스를 갱신합니다." alt="" coords="9,139,207,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="241,143,208,149,207,144,246,141"/>
+<area shape="rect" id="Node000005" href="$class_a_paradise_squad_scene_manager.html#af281fb3f35821169b4d415d94d55925b" title="Subsystem의 현재 편성 데이터를 읽어와 3D 모델링을 전면 갱신합니다." alt="" coords="5,205,211,248"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="302,154,212,196,180,207,179,202,210,191,297,156"/>
+</map>

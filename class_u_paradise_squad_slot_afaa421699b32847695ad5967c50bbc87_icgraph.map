@@ -1,0 +1,5 @@
+<map id="UParadiseSquadSlot::UpdateSlot" name="UParadiseSquadSlot::UpdateSlot">
+<area shape="rect" id="Node000001" title="데이터로 슬롯 갱신" alt="" coords="272,5,414,48"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_squad_formation_widget.html#a35766c66da4e2957c180c1d621eb4ed5" title="지정된 인덱스를 가진 편성 슬롯의 표시 데이터를 갱신합니다." alt="" coords="5,5,224,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="254,27,224,29,224,24,259,27"/>
+</map>

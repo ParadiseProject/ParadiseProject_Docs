@@ -1,0 +1,8 @@
+<map id="Source/Paradise/Private/UI/Panel" name="Source/Paradise/Private/UI/Panel">
+<area shape="rect" id="node2" href="dir_d3183c5b09787c8630ce454df525def0.html" title="Enhance" alt="" coords="116,64,188,91"/>
+<area shape="rect" id="node3" href="dir_3078bea7f4d3e788caac18b4aab677fd.html" title="Ingame" alt="" coords="212,64,276,91"/>
+<area shape="rect" id="node4" href="dir_d54aa6ab7228ccce7b776f7de04d5144.html" title="Lobby" alt="" coords="300,64,356,91"/>
+<area shape="rect" id="node5" href="dir_ec01e4cca18710045c62629d82b4997c.html" title="Summon" alt="" coords="381,64,454,91"/>
+<area shape="rect" id="clust2" href="dir_a44fb4d5e289a0089759f9109fdac685.html" alt="" coords="27,53,465,101"/>
+<area shape="rect" id="clust1" href="dir_989e52febe33858cf9855250e2c7e6b9.html" title="UI" alt="" coords="16,16,476,112"/>
+</map>

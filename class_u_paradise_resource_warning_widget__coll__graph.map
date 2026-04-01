@@ -1,0 +1,5 @@
+<map id="UParadiseResourceWarningWidget" name="UParadiseResourceWarningWidget">
+<area shape="rect" id="Node000001" title="재화(골드, 에테르, 조각 등) 부족 시 표시되는 범용 경고 팝업 (View)" alt="" coords="5,123,180,357"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="48,5,138,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,87,95,123,90,123,92,92"/>
+</map>

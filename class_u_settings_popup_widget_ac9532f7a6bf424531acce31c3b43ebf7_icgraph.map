@@ -1,0 +1,5 @@
+<map id="USettingsPopupWidget::OpenSettings" name="USettingsPopupWidget::OpenSettings">
+<area shape="rect" id="Node000001" title="팝업을 화면에 표시하고 게임을 일시정지합니다." alt="" coords="211,5,368,48"/>
+<area shape="rect" id="Node000002" href="$class_u_settings_popup_widget.html#aef31abfc1216e4c944e071078194af82" title="설정창을 열고 닫는 토글 함수입니다." alt="" coords="5,5,163,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,27,163,29,163,24,198,26"/>
+</map>

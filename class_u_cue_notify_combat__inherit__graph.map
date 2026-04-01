@@ -1,0 +1,5 @@
+<map id="UCueNotifyCombat" name="UCueNotifyCombat">
+<area shape="rect" id="Node000001" title="모든 전투 이펙트(타격, 스킬 등)를 처리하는 마스터 큐" alt="" coords="5,139,198,208"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="32,5,171,91"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,104,104,140,99,138,100,108"/>
+</map>

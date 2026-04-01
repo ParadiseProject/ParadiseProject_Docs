@@ -1,0 +1,9 @@
+<map id="UParadiseGachaResultWidget::ShowResults" name="UParadiseGachaResultWidget::ShowResults">
+<area shape="rect" id="Node000001" title="Controller로부터 최종 뽑기 결과를 전달받아 개수에 맞게 화면을 세팅합니다." alt="" coords="5,75,205,117"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_gacha_result_widget.html#a46e5913897769b448afd966ec5aea181" title="10연차 전용 UI 갱신 (블루프린트에서 니케 스타일 10칸 슬롯 바인딩)" alt="" coords="253,29,452,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,75,240,71,235,73,206,80"/>
+<area shape="rect" id="Node000003" href="$class_u_paradise_gacha_result_widget.html#aa23ffe84106aec2cc461c50e10b6197e" title="1연차 전용 UI 갱신 (블루프린트에서 상세 정보, 전신 일러스트 바인딩)" alt="" coords="253,120,452,163"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="205,112,240,120,235,120,205,117"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="306,28,304,19,312,10,328,5,352,3,379,5,396,14,391,14,377,10,352,8,329,10,315,15,309,21,311,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="306,118,304,110,312,101,328,95,352,93,379,96,396,105,391,104,377,101,352,99,329,101,315,105,309,111,310,121"/>
+</map>

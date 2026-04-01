@@ -1,0 +1,5 @@
+<map id="UParadiseSummonPopup" name="UParadiseSummonPopup">
+<area shape="rect" id="Node000001" title="소환 시스템의 메인 팝업 위젯" alt="" coords="5,123,180,405"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="48,5,138,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,87,95,123,90,122,92,92"/>
+</map>

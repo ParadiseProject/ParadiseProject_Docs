@@ -1,0 +1,10 @@
+<map id="UInventorySystem::EquipItemToCharacter" name="UInventorySystem::EquipItemToCharacter">
+<area shape="rect" id="Node000001" title="특정 캐릭터(UID 기반)에게 장비를 장착시킵니다." alt="" coords="5,59,203,101"/>
+<area shape="rect" id="Node000002" href="$class_u_inventory_system.html#a2841d2f66cfc81e276b2c8a0441a3f90" title="아이템 ID를 기반으로 장착되어야 할 슬롯을 찾습니다." alt="" coords="251,37,499,64"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="203,67,238,65,232,66,204,72"/>
+<area shape="rect" id="Node000004" href="$class_u_inventory_system.html#adddc18f7ebe827490361b147bc643e67" title="GUID로 아이템 데이터 포인터 반환 (장비 장착 시 필수)." alt="" coords="282,88,468,131"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="203,88,269,97,264,98,203,93"/>
+<area shape="rect" id="Node000003" href="$class_u_paradise_game_instance.html#aef686533e89ef74a127adac8322b8c51" title="[템플릿] 특정 테이블에서 ID로 데이터를 찾아 해당 구조체로 반환하는 함수" alt="" coords="547,29,714,72"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="499,48,534,50,529,51,500,53"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="583,27,580,19,589,10,605,5,631,3,658,5,676,14,671,14,657,10,631,8,606,10,591,15,586,21,587,30"/>
+</map>

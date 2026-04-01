@@ -1,0 +1,5 @@
+<map id="FItemBaseAssets" name="FItemBaseAssets">
+<area shape="rect" id="Node000001" title="아이템의 외형(Visual)과 UI 리소스를 관리하는 부모 구조체" alt="" coords="5,123,137,235"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="18,5,125,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="72,87,74,123,69,122,70,92"/>
+</map>

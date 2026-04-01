@@ -1,0 +1,11 @@
+<map id="AProjectileBase" name="AProjectileBase">
+<area shape="rect" id="Node000001" title=" " alt="" coords="32,393,266,804"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,188,56,257"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="46,269,87,393,82,394,46,274"/>
+<area shape="rect" id="Node000003" href="$class_i_object_pool_interface.html" title=" " alt="" coords="80,177,218,268"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="150,280,152,394,147,393,149,286"/>
+<area shape="rect" id="Node000004" href="$struct_f_projectile_stats.html" title="원거리 스킬(투사체)에만 사용되는 전용 전투 수치 데이터 (별도의 엑셀 테이블로 관리)" alt="" coords="242,124,390,321"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="274,319,250,379,245,376,271,323"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="263,5,369,75"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="317,87,319,125,313,124,315,92"/>
+</map>

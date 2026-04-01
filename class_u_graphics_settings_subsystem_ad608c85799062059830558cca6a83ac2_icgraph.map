@@ -1,0 +1,5 @@
+<map id="UGraphicsSettingsSubsystem::SetGraphicsQuality" name="UGraphicsSettingsSubsystem::SetGraphicsQuality">
+<area shape="rect" id="Node000001" title="그래픽 퀄리티를 변경하고 즉시 적용 및 디스크에 저장합니다." alt="" coords="292,5,489,48"/>
+<area shape="rect" id="Node000002" href="$class_u_graphics_settings_subsystem.html#a7f3787d5560c94655b27e2170c9ccf3c" title="유저의 메모리를 체크하고 강제적으로 그래픽 옵션을 적용하는 함수" alt="" coords="5,5,244,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="273,27,244,29,244,24,278,27"/>
+</map>

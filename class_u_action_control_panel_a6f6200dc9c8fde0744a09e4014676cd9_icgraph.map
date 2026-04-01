@@ -1,0 +1,5 @@
+<map id="UActionControlPanel::InitActionPanel" name="UActionControlPanel::InitActionPanel">
+<area shape="rect" id="Node000001" title="데이터 테이블을 기반으로 패널 전체를 초기화합니다." alt="" coords="199,5,342,48"/>
+<area shape="rect" id="Node000002" href="$class_u_action_control_panel.html#a7f0fdb31cdc7d2da27f2a15acc63acd1" title="특정 플레이어 인덱스의 데이터를 기반으로 액션 패널 전체를 스스로 갱신합니다." alt="" coords="5,5,151,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,27,151,29,151,24,186,26"/>
+</map>

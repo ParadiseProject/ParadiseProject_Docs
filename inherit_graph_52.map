@@ -1,0 +1,9 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,31,132,57"/>
+<area shape="rect" id="Node000001" href="$class_u_base_gameplay_ability.html" title="프로젝트의 모든 게임플레이 어빌리티(GA)가 상속받아야 하는 기본 클래스입니다." alt="" coords="180,31,336,57"/>
+<area shape="poly" id="edge112_Node000000_Node000001" title=" " alt="" coords="147,41,182,44,176,44,147,47"/>
+<area shape="rect" id="Node000002" href="$class_u_area_action_base.html" title=" " alt="" coords="398,5,523,32"/>
+<area shape="poly" id="edge113_Node000001_Node000002" title=" " alt="" coords="351,30,400,26,395,27,352,35"/>
+<area shape="rect" id="Node000003" href="$class_u_projectile_attack_base.html" title=" " alt="" coords="384,56,537,83"/>
+<area shape="poly" id="edge114_Node000001_Node000003" title=" " alt="" coords="352,53,386,60,381,60,351,58"/>
+</map>

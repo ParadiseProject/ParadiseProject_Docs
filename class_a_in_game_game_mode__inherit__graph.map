@@ -1,0 +1,5 @@
+<map id="AInGameGameMode" name="AInGameGameMode">
+<area shape="rect" id="Node000001" title="게임의 규칙, 스테이지 진행, 페이즈 전환 로직을 총괄하는 클래스입니다." alt="" coords="5,123,198,725"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="44,5,160,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,87,104,123,99,123,102,92"/>
+</map>

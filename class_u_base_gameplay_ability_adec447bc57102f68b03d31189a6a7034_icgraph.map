@@ -1,0 +1,7 @@
+<map id="UBaseGameplayAbility::ApplySpecHandleToTarget" name="UBaseGameplayAbility::ApplySpecHandleToTarget">
+<area shape="rect" id="Node000001" title="생성된 스펙 핸들을 타겟 액터에게 적용합니다." alt="" coords="492,5,675,48"/>
+<area shape="rect" id="Node000002" href="$class_u_area_action_base.html#a0007d2d678769d53b6da1599de64afac" title="WaitGameplayEvent 태스크에서 이벤트(타격)가 감지되었을 때 호출됩니다." alt="" coords="235,5,444,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="474,27,445,29,444,24,479,27"/>
+<area shape="rect" id="Node000003" href="$class_u_area_action_base.html#a4b8eebe1404f39d0bf1f21c0511dceb9" title="어빌리티 실행 진입점." alt="" coords="5,5,187,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="216,27,187,29,187,24,222,26"/>
+</map>

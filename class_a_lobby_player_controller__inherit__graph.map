@@ -1,0 +1,5 @@
+<map id="ALobbyPlayerController" name="ALobbyPlayerController">
+<area shape="rect" id="Node000001" title="로비 전용 플레이어 컨트롤러" alt="" coords="5,123,180,661"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="36,5,149,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,87,95,123,90,123,93,92"/>
+</map>

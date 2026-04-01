@@ -1,0 +1,8 @@
+<map id="UInventorySystem::GetOwnedCharacters" name="UInventorySystem::GetOwnedCharacters">
+<area shape="rect" id="Node000001" title=" " alt="" coords="265,39,465,81"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="404,23,391,20,365,17,341,19,326,24,320,30,322,39,317,37,315,29,323,20,340,14,365,12,392,14,410,23"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_enhance_popup_widget.html#a6a9056d423836ee0015e21dc23dd9936" title="현재 탭에 맞는 데이터를 InventorySystem에서 가져와 우측 패널을 갱신합니다." alt="" coords="5,5,217,48"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="247,45,217,43,217,38,252,44"/>
+<area shape="rect" id="Node000003" href="$class_u_paradise_squad_main_widget.html#a76ac7f88460539e62b75c3775508a09b" title="현재 탭에 맞는 데이터를 수집하여 인벤토리 패널을 갱신합니다." alt="" coords="17,72,205,115"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="247,76,206,84,205,78,252,75"/>
+</map>

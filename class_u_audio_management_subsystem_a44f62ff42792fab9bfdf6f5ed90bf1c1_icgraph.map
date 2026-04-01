@@ -1,0 +1,5 @@
+<map id="UAudioManagementSubsystem::StopBGM" name="UAudioManagementSubsystem::StopBGM">
+<area shape="rect" id="Node000001" title="현재 재생 중인 배경음악을 부드럽게 정지합니다." alt="" coords="259,5,464,48"/>
+<area shape="rect" id="Node000002" href="$class_u_audio_management_subsystem.html#a047fcd49f0960e1d275048c8da1c42d6" title="새로운 배경음악을 재생합니다." alt="" coords="5,5,211,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="240,27,211,29,211,24,245,27"/>
+</map>

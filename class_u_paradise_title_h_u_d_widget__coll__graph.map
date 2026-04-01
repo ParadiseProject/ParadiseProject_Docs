@@ -1,0 +1,5 @@
+<map id="UParadiseTitleHUDWidget" name="UParadiseTitleHUDWidget">
+<area shape="rect" id="Node000001" title="게임 타이틀 화면(Touch to Start)을 관리하는 메인 HUD 위젯입니다." alt="" coords="5,123,193,277"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="10,5,189,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,87,102,123,97,122,98,92"/>
+</map>

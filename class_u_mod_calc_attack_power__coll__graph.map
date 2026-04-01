@@ -1,0 +1,5 @@
+<map id="UModCalcAttackPower" name="UModCalcAttackPower">
+<area shape="rect" id="Node000001" title="시전자(Source)의 공격력에 비례하여 타겟(Target)의 공격력 버프 수치를 동적으로 계산하는 MMC 클래스입니다." alt="" coords="36,123,205,229"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,235,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,88,123,124,118,122,119,92"/>
+</map>

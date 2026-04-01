@@ -1,0 +1,5 @@
+<map id="UAudioManagementSubsystem" name="UAudioManagementSubsystem">
+<area shape="rect" id="Node000001" title="게임 내 배경음(BGM)의 재생 및 흐름을 전담 관리하는 시스템입니다." alt="" coords="5,123,200,213"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="17,5,188,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,87,105,124,100,122,101,92"/>
+</map>

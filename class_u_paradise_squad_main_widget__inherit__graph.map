@@ -1,0 +1,5 @@
+<map id="UParadiseSquadMainWidget" name="UParadiseSquadMainWidget">
+<area shape="rect" id="Node000001" title="편성(Squad) 시스템의 메인 컨트롤러 (Mediator Pattern) 위젯" alt="" coords="5,123,183,576"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="49,5,139,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,87,97,123,92,123,94,92"/>
+</map>

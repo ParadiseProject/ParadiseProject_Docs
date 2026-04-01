@@ -1,0 +1,10 @@
+<map id="UParadiseSquadDetailWidget::ShowInfo" name="UParadiseSquadDetailWidget::ShowInfo">
+<area shape="rect" id="Node000001" title="전달받은 데이터를 기반으로 UI 요소를 렌더링합니다. (Data&#45;Driven)" alt="" coords="5,96,200,139"/>
+<area shape="rect" id="Node000002" href="$class_u_inventory_system.html#abf641b1fc597d0962a9c96d20857de4f" title="ID로 보유 캐릭터의 상세 데이터를 (ID기반으로) 검색하여 반환합니다." alt="" coords="248,5,464,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,93,247,57,270,52,265,54,249,63,157,98"/>
+<area shape="rect" id="Node000003" href="$class_u_paradise_game_instance.html#aef686533e89ef74a127adac8322b8c51" title="[템플릿] 특정 테이블에서 ID로 데이터를 찾아 해당 구조체로 반환하는 함수" alt="" coords="272,96,440,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="200,115,259,117,254,118,200,120"/>
+<area shape="rect" id="Node000004" href="$class_u_inventory_system.html#adddc18f7ebe827490361b147bc643e67" title="GUID로 아이템 데이터 포인터 반환 (장비 장착 시 필수)." alt="" coords="263,163,448,205"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="186,137,260,158,255,159,186,142"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="308,94,306,86,314,77,331,71,356,69,383,72,401,80,395,80,382,77,356,75,332,77,317,81,311,87,313,97"/>
+</map>

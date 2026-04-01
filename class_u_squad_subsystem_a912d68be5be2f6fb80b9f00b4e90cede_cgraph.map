@@ -1,0 +1,10 @@
+<map id="USquadSubsystem::SetPlayerToSlot" name="USquadSubsystem::SetPlayerToSlot">
+<area shape="rect" id="Node000001" title="로비 편성 UI에서 특정 슬롯(0, 1, 2)에 플레이어를 배치할 때 호출합니다." alt="" coords="5,39,205,81"/>
+<area shape="rect" id="Node000002" href="$class_u_squad_subsystem.html#a4fc351dffd16448fcee6632e7f0c9ac4" title="중복 편성 방지 (이미 스쿼드에 있는 플레이어인지 체크)" alt="" coords="253,5,443,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,44,240,41,234,43,206,49"/>
+<area shape="rect" id="Node000003" href="$class_u_paradise_game_instance.html#aa78dc6310cd0855e0e1aa81c057d68c1" title="데이터 테이블을 조회하여 해당 플레이어 ID가 존재하는지 확인하는 헬퍼 함수" alt="" coords="264,72,432,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="205,71,252,80,246,80,205,76"/>
+<area shape="rect" id="Node000004" href="$class_u_paradise_game_instance.html#aef686533e89ef74a127adac8322b8c51" title="[템플릿] 특정 테이블에서 ID로 데이터를 찾아 해당 구조체로 반환하는 함수" alt="" coords="491,72,658,115"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="432,91,478,93,473,93,432,96"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="532,70,530,62,537,53,552,47,575,45,599,48,615,57,610,56,598,53,575,51,553,53,540,57,535,63,536,73"/>
+</map>

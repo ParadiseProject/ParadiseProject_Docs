@@ -1,0 +1,5 @@
+<map id="AInGameGameState" name="AInGameGameState">
+<area shape="rect" id="Node000001" title="인게임 플레이 중의 전역 상태(타이머, 페이즈, 보상 정보)를 관리하는 클래스입니다." alt="" coords="5,123,192,533"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="41,5,157,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,87,101,123,96,123,99,93"/>
+</map>

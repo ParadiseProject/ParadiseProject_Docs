@@ -1,0 +1,6 @@
+<map id="UParadiseGachaResultWidget::OnDisplaySingleResult" name="UParadiseGachaResultWidget::OnDisplaySingleResult">
+<area shape="rect" id="Node000001" title="1연차 전용 UI 갱신 (블루프린트에서 상세 정보, 전신 일러스트 바인딩)" alt="" coords="253,29,452,72"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="391,13,377,10,352,8,329,10,315,15,309,21,310,30,306,27,304,19,312,10,328,5,352,3,379,5,396,14"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_gacha_result_widget.html#ae33f300184740b56ea858bab3c87469d" title="Controller로부터 최종 뽑기 결과를 전달받아 개수에 맞게 화면을 세팅합니다." alt="" coords="5,29,205,72"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="234,51,205,53,205,48,240,50"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,31,102,57"/>
+<area shape="rect" id="Node000001" href="$class_u_paradise_save_game.html" title="게임의 영구 저장 데이터를 담는 클래스" alt="" coords="150,5,297,32"/>
+<area shape="poly" id="edge125_Node000000_Node000001" title=" " alt="" coords="117,32,152,29,147,31,118,37"/>
+<area shape="rect" id="Node000002" href="$class_u_settings_save_game.html" title="환경설정(볼륨 등)만 저장하는 전용 세이브 게임입니다." alt="" coords="151,56,296,83"/>
+<area shape="poly" id="edge126_Node000000_Node000002" title=" " alt="" coords="117,51,153,58,148,59,117,56"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="UParadiseSquadDetailWidget" name="UParadiseSquadDetailWidget">
+<area shape="rect" id="Node000001" title="편성 화면 좌측 하단 상세 정보 패널. 상태에 따라 교체/장비 버튼 또는 확인/취소 버튼을 표시함." alt="" coords="5,123,189,789"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="52,5,142,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,87,100,123,95,123,97,92"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="IObjectPoolInterface" name="IObjectPoolInterface">
+<area shape="rect" id="Node000001" title=" " alt="" coords="312,5,450,96"/>
+<area shape="rect" id="Node000002" href="$class_a_damage_text_actor.html" title="데미지 숫자를 3D 월드에 표시하는 풀링 가능한 액터입니다." alt="" coords="5,336,239,555"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="299,102,276,122,254,146,222,191,195,240,155,337,150,336,191,237,218,188,250,142,273,118,301,97"/>
+<area shape="rect" id="Node000003" href="$class_a_projectile_base.html" title=" " alt="" coords="264,229,498,661"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="382,108,384,230,378,229,380,114"/>
+<area shape="rect" id="Node000004" href="$class_a_unit_base.html" title=" " alt="" coords="523,144,757,747"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="461,97,489,118,512,142,525,160,520,161,508,146,486,122,463,102"/>
+<area shape="rect" id="Node000005" href="$class_a_home_base.html" title=" " alt="" coords="496,912,604,1024"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="588,760,562,914,557,911,584,763"/>
+<area shape="rect" id="Node000006" href="$class_a_skill_caster_unit.html" title="평타 외에 여러 개의 액티브 스킬을 사용하는 유닛(보스, 특수 패밀리어 등)의 클래스입니다." alt="" coords="629,795,827,1141"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="694,759,701,796,696,794,692,764"/>
+</map>

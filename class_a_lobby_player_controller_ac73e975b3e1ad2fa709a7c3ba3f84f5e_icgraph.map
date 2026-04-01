@@ -1,0 +1,5 @@
+<map id="ALobbyPlayerController::SetLobbyMenu" name="ALobbyPlayerController::SetLobbyMenu">
+<area shape="rect" id="Node000001" title="메뉴 변경을 요청합니다. (UI 버튼 등에서 호출)" alt="" coords="259,5,417,48"/>
+<area shape="rect" id="Node000002" href="$class_a_lobby_player_controller.html#ad11211269ee95b55edba0c260e829ac2" title="컨텍스트를 유지한 채 직전 메뉴로 돌아갑니다." alt="" coords="5,5,211,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="240,27,211,29,211,24,246,27"/>
+</map>

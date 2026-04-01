@@ -1,0 +1,9 @@
+<map id="USettingsPopupWidget::CloseSettings" name="USettingsPopupWidget::CloseSettings">
+<area shape="rect" id="Node000001" title="팝업을 화면에서 숨기고 게임 시간을 복구하며 디스크 저장을 수행합니다." alt="" coords="433,39,590,81"/>
+<area shape="rect" id="Node000002" href="$class_u_settings_popup_widget.html#a14ff3f91a29c722cb50be90d77ce8d14" title="컨트롤러에서 ESC(향상된 입력)를 눌렀을 때, 마우스로 Resume 버튼을 누른 것과 100% 동일한 로직을 실행하도록 public으로 개방합니다." alt="" coords="211,39,385,81"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="415,60,386,63,385,57,421,60"/>
+<area shape="rect" id="Node000003" href="$class_u_settings_popup_widget.html#a850b3ab7fd43f49bd84c1cd8b1d24d83" title="위젯이 최초 생성될 때 호출됩니다." alt="" coords="5,5,163,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="192,45,163,42,163,36,198,43"/>
+<area shape="rect" id="Node000004" href="$class_u_settings_popup_widget.html#aef31abfc1216e4c944e071078194af82" title="설정창을 열고 닫는 토글 함수입니다." alt="" coords="5,72,163,115"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="192,77,164,84,163,78,198,76"/>
+</map>

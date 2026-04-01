@@ -1,0 +1,5 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,5,106,32"/>
+<area shape="rect" id="Node000001" href="$class_u_base_attribute_set.html" title="게임 내 모든 유닛(플레이어, 몬스터, 소환수)이 공유하는 기본 스탯 클래스" alt="" coords="154,5,284,32"/>
+<area shape="poly" id="edge88_Node000000_Node000001" title=" " alt="" coords="121,16,156,18,151,19,121,21"/>
+</map>

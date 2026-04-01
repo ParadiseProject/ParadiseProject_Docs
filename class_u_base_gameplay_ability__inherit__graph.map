@@ -1,0 +1,9 @@
+<map id="UBaseGameplayAbility" name="UBaseGameplayAbility">
+<area shape="rect" id="Node000001" title="프로젝트의 모든 게임플레이 어빌리티(GA)가 상속받아야 하는 기본 클래스입니다." alt="" coords="110,123,320,544"/>
+<area shape="rect" id="Node000003" href="$class_u_area_action_base.html" title=" " alt="" coords="5,667,202,779"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="152,556,122,668,117,666,149,560"/>
+<area shape="rect" id="Node000004" href="$class_u_projectile_attack_base.html" title=" " alt="" coords="227,592,424,853"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="279,556,291,593,286,591,278,561"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="157,5,272,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="215,87,217,123,212,123,214,92"/>
+</map>

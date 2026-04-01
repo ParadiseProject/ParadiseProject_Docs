@@ -1,0 +1,13 @@
+<map id="IParadiseSaveInterface" name="IParadiseSaveInterface">
+<area shape="rect" id="Node000001" title=" " alt="" coords="436,5,591,96"/>
+<area shape="rect" id="Node000002" href="$class_u_economy_subsystem.html" title="게임 내 모든 재화(화폐)의 획득, 소모, 보유량 조회를 전담하는 경제 매니저 클래스입니다." alt="" coords="5,229,160,427"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="419,58,361,68,296,84,231,109,201,126,174,146,155,164,140,185,115,231,110,228,135,182,151,161,170,142,199,122,229,105,294,79,360,63,423,55"/>
+<area shape="rect" id="Node000003" href="$class_u_gacha_subsystem.html" title="가챠 확률 계산 및 천장(Pity), 중복 조각 변환 로직을 전담하는 백엔드 코어" alt="" coords="184,208,392,448"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="445,104,406,146,358,210,354,207,402,142,441,107"/>
+<area shape="rect" id="Node000004" href="$class_u_inventory_system.html" title="플레이어(지휘관)의 자산(영웅, 병사, 장비)을 관리하는 컴포넌트" alt="" coords="416,144,611,512"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="515,108,516,146,511,143,512,113"/>
+<area shape="rect" id="Node000005" href="$class_u_squad_subsystem.html" title="로비 편성 UI와 인게임(3인 플레이어 스폰 및 스위칭) 사이의 데이터를 관리하는 서브시스템" alt="" coords="635,155,822,501"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="585,103,625,142,638,160,632,159,621,146,584,108"/>
+<area shape="rect" id="Node000006" href="$class_u_stage_subsystem.html" title=" " alt="" coords="845,208,1008,448"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="605,56,662,66,722,83,782,107,835,142,864,172,887,209,882,208,860,175,832,146,779,112,721,88,661,71,606,62"/>
+</map>

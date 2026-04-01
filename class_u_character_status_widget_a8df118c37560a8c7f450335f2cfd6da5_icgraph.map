@@ -1,0 +1,9 @@
+<map id="UCharacterStatusWidget::OnHealthChanged" name="UCharacterStatusWidget::OnHealthChanged">
+<area shape="rect" id="Node000001" title="체력 변경 시 호출되는 콜백 함수." alt="" coords="598,5,766,48"/>
+<area shape="rect" id="Node000002" href="$class_u_character_status_widget.html#a0f0994446143efe63407851dc3a2132a" title="ASC가 완벽히 초기화된 직후 외부에서 호출하여 UI와 GAS를 연결합니다." alt="" coords="383,5,550,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="580,27,551,29,551,24,585,27"/>
+<area shape="rect" id="Node000003" href="$class_u_party_status_panel.html#a9b1ea60b7f8ffac7b06e36bdc77270ed" title="파티원을 바구니(컨테이너)에 한 명씩 동적으로 추가하고 데이터를 연결합니다." alt="" coords="194,5,335,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="365,27,335,29,335,24,370,27"/>
+<area shape="rect" id="Node000004" href="$class_a_in_game_controller.html#a0f33282e13f71be8d79dee4d991e811f" title="생성된 캐릭터(데이터)를 UI와 연동합니다." alt="" coords="5,5,146,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="175,27,146,29,146,24,181,26"/>
+</map>

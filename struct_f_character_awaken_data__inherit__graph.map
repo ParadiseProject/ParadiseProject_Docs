@@ -1,0 +1,5 @@
+<map id="FCharacterAwakenData" name="FCharacterAwakenData">
+<area shape="rect" id="Node000001" title="캐릭터 각성(돌파) 시 필요한 재화 및 해금되는 능력치를 정의합니다." alt="" coords="5,123,185,256"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="42,5,149,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,87,98,124,93,122,94,92"/>
+</map>

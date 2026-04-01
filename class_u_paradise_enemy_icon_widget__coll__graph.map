@@ -1,0 +1,5 @@
+<map id="UParadiseEnemyIconWidget" name="UParadiseEnemyIconWidget">
+<area shape="rect" id="Node000001" title="스테이지 상세 정보창에 표시되는 개별 적(Enemy) 아이콘 뷰 위젯" alt="" coords="5,123,184,213"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="50,5,140,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,87,97,124,92,122,93,92"/>
+</map>

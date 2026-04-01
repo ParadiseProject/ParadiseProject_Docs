@@ -1,0 +1,5 @@
+<map id="UResultCharacterPanelWidget" name="UResultCharacterPanelWidget">
+<area shape="rect" id="Node000001" title="결과 화면에서 여러 캐릭터 슬롯(Slot)들을 관리하고 배치하는 컨테이너 위젯." alt="" coords="5,123,195,320"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="55,5,145,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,87,103,123,98,122,99,92"/>
+</map>

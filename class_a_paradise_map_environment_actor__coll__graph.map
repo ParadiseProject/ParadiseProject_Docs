@@ -1,0 +1,5 @@
+<map id="AParadiseMapEnvironmentActor" name="AParadiseMapEnvironmentActor">
+<area shape="rect" id="Node000001" title="로비/스테이지 선택 화면의 3D 맵 배경(지도 널빤지)을 전담하는 액터입니다." alt="" coords="5,123,226,256"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="90,5,141,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,88,118,124,113,122,115,92"/>
+</map>

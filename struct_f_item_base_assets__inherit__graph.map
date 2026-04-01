@@ -1,0 +1,9 @@
+<map id="FItemBaseAssets" name="FItemBaseAssets">
+<area shape="rect" id="Node000001" title="아이템의 외형(Visual)과 UI 리소스를 관리하는 부모 구조체" alt="" coords="105,123,237,235"/>
+<area shape="rect" id="Node000003" href="$struct_f_armor_assets.html" title="방어구 전용 에셋 데이터" alt="" coords="5,336,155,427"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="141,246,103,337,98,335,138,251"/>
+<area shape="rect" id="Node000004" href="$struct_f_weapon_assets.html" title="무기 전용 에셋 데이터" alt="" coords="180,283,346,480"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="203,246,221,283,216,283,202,251"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="118,5,224,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,87,174,123,168,122,170,92"/>
+</map>

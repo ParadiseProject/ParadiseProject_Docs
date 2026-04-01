@@ -1,0 +1,11 @@
+<map id="FWeaponAssets" name="FWeaponAssets">
+<area shape="rect" id="Node000001" title="무기 전용 에셋 데이터" alt="" coords="145,372,312,505"/>
+<area shape="rect" id="Node000002" href="$struct_f_item_base_assets.html" title="아이템의 외형(Visual)과 UI 리소스를 관리하는 부모 구조체" alt="" coords="5,145,137,257"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,267,188,372,183,373,115,272"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="18,5,125,75"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="72,87,74,146,69,145,71,92"/>
+<area shape="rect" id="Node000004" href="$struct_f_combat_ability_setup.html" title="하나의 전투 행동(평타, 스킬 등)에 필요한 필수 GAS 로직 세트" alt="" coords="161,145,296,257"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="230,255,231,356,226,355,227,259"/>
+<area shape="rect" id="Node000005" href="$struct_f_weapon_f_x_settings.html" title="무기 전용 FX 구조체 (Weapon)" alt="" coords="320,124,452,279"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="383,277,375,315,359,349,327,385,324,380,354,347,370,314,380,281"/>
+</map>

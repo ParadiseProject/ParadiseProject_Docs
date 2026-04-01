@@ -1,0 +1,7 @@
+<map id="FWeaponStats" name="FWeaponStats">
+<area shape="rect" id="Node000001" title="무기 전용 수치 데이터 구조체" alt="" coords="5,347,178,523"/>
+<area shape="rect" id="Node000002" href="$struct_f_item_base_stats.html" title="아이템의 수치(Data)와 로직적인 속성을 담당하는 최상위 부모 구조체입니다." alt="" coords="36,123,147,299"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,311,94,347,89,347,91,316"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="38,5,145,75"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="92,87,94,123,89,123,92,92"/>
+</map>

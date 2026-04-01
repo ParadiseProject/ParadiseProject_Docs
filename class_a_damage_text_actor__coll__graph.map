@@ -1,0 +1,7 @@
+<map id="ADamageTextActor" name="ADamageTextActor">
+<area shape="rect" id="Node000001" title="데미지 숫자를 3D 월드에 표시하는 풀링 가능한 액터입니다." alt="" coords="5,144,239,363"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="38,16,89,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,97,93,144,88,144,77,102"/>
+<area shape="rect" id="Node000003" href="$class_i_object_pool_interface.html" title=" " alt="" coords="113,5,251,96"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="166,108,157,145,152,143,164,113"/>
+</map>

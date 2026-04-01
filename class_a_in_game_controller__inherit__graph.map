@@ -1,0 +1,5 @@
+<map id="AInGameController" name="AInGameController">
+<area shape="rect" id="Node000001" title="인게임 플레이어 컨트롤러" alt="" coords="5,123,208,619"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="50,5,163,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,87,109,123,104,123,107,92"/>
+</map>

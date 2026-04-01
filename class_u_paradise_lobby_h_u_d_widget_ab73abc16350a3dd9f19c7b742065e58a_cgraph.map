@@ -1,0 +1,5 @@
+<map id="UParadiseLobbyHUDWidget::NativeConstruct" name="UParadiseLobbyHUDWidget::NativeConstruct">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,194,48"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_lobby_h_u_d_widget.html#a7fa5daa67ba69338b8d53e51b0d7bd90" title="컨트롤러에 의해 호출되어 화면을 갱신합니다." alt="" coords="242,5,430,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,24,229,26,224,27,194,29"/>
+</map>

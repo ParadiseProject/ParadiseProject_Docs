@@ -1,0 +1,5 @@
+<map id="UActionControlPanel::LockOtherActionButtons" name="UActionControlPanel::LockOtherActionButtons">
+<area shape="rect" id="Node000001" title="특정 어빌리티 실행 시, 다른 액션 버튼들의 터치를 차단하거나 해제합니다." alt="" coords="199,5,370,48"/>
+<area shape="rect" id="Node000002" href="$class_u_action_control_panel.html#a7f0fdb31cdc7d2da27f2a15acc63acd1" title="특정 플레이어 인덱스의 데이터를 기반으로 액션 패널 전체를 스스로 갱신합니다." alt="" coords="5,5,151,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,27,151,29,151,24,186,26"/>
+</map>

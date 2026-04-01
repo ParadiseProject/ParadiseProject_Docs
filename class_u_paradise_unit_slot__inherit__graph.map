@@ -1,0 +1,7 @@
+<map id="UParadiseUnitSlot" name="UParadiseUnitSlot">
+<area shape="rect" id="Node000001" title="유닛/퍼밀리어 전용 인벤토리 슬롯 위젯" alt="" coords="36,603,155,672"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_item_slot.html" title=" " alt="" coords="5,123,186,555"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,567,98,604,93,602,94,572"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="51,5,141,75"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="96,87,98,123,93,123,96,92"/>
+</map>

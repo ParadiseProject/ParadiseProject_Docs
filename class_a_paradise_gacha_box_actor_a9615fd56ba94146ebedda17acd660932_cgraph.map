@@ -1,0 +1,5 @@
+<map id="AParadiseGachaBoxActor::PlayGachaSequence" name="AParadiseGachaBoxActor::PlayGachaSequence">
+<area shape="rect" id="Node000001" title="가챠 연출을 시작합니다. (GachaSubsystem → 이 함수 호출)" alt="" coords="5,5,179,48"/>
+<area shape="rect" id="Node000002" href="$class_a_paradise_gacha_box_actor.html#a7de797f3cd3e0e5bc17ef112692543a6" title="[추가] 상자가 바닥에 쿵! 떨어지는 순간 시퀀서(Event Track)에서 호출할 함수" alt="" coords="227,5,400,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="179,24,214,26,208,27,179,29"/>
+</map>

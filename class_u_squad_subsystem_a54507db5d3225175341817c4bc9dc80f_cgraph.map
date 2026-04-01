@@ -1,0 +1,10 @@
+<map id="USquadSubsystem::SetFamiliarToSlot" name="USquadSubsystem::SetFamiliarToSlot">
+<area shape="rect" id="Node000001" title="로비 편성 UI에서 특정 슬롯(0 ~ 4)에 퍼밀리어를 배치할 때 호출합니다." alt="" coords="5,39,214,81"/>
+<area shape="rect" id="Node000002" href="$class_u_squad_subsystem.html#acda395e8f89373907ec8385934818f0d" title="퍼밀리어 중복 편성 방지 체크" alt="" coords="262,5,461,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,44,249,41,244,43,215,49"/>
+<area shape="rect" id="Node000003" href="$class_u_paradise_game_instance.html#a329efef782338b5a319082d9c6417eeb" title="데이터 테이블을 조회하여 해당 퍼밀리어 ID가 존재하는지 확인하는 함수" alt="" coords="278,72,445,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="214,71,265,80,259,80,214,76"/>
+<area shape="rect" id="Node000004" href="$class_u_paradise_game_instance.html#aef686533e89ef74a127adac8322b8c51" title="[템플릿] 특정 테이블에서 ID로 데이터를 찾아 해당 구조체로 반환하는 함수" alt="" coords="509,72,676,115"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="445,91,496,93,491,93,445,96"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="549,70,547,62,554,53,570,47,593,45,617,48,634,57,629,56,616,53,593,51,571,53,557,57,552,63,554,73"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="UParadiseStageDetailWidget" name="UParadiseStageDetailWidget">
+<area shape="rect" id="Node000001" title="스테이지 진입 전 상세 정보 팝업 (스쿼드 확인, 적 정보 표기, 진입 제어)" alt="" coords="5,123,186,405"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="51,5,140,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,87,98,123,93,122,95,92"/>
+</map>

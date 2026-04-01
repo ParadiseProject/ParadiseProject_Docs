@@ -1,0 +1,5 @@
+<map id="UGrowthSubsystem" name="UGrowthSubsystem">
+<area shape="rect" id="Node000001" title="캐릭터 레벨업, 각성(돌파), 장비 강화 등 &#39;성장 로직&#39;을 전담하는 시스템" alt="" coords="5,123,190,256"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="12,5,184,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,87,100,124,95,122,97,92"/>
+</map>

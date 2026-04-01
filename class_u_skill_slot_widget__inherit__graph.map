@@ -1,0 +1,5 @@
+<map id="USkillSlotWidget" name="USkillSlotWidget">
+<area shape="rect" id="Node000001" title="개별 스킬의 아이콘 표시 및 쿨타임 오버레이 로직을 전담합니다. 캐릭터 태그 시 상위 패널에 의해 데이터가 재설정됩니다." alt="" coords="5,123,180,427"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="48,5,138,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,87,95,123,90,123,92,92"/>
+</map>

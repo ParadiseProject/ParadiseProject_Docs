@@ -1,0 +1,5 @@
+<map id="UGameTimerWidget" name="UGameTimerWidget">
+<area shape="rect" id="Node000001" title="인게임 남은 시간을 표시하는 위젯 (뷰 전담)" alt="" coords="5,123,135,235"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="25,5,115,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="71,87,73,123,68,122,69,92"/>
+</map>

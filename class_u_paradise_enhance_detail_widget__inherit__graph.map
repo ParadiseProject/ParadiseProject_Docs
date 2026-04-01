@@ -1,0 +1,5 @@
+<map id="UParadiseEnhanceDetailWidget" name="UParadiseEnhanceDetailWidget">
+<area shape="rect" id="Node000001" title="강화/돌파 대상의 상세 정보를 표시하는 순수 View 위젯" alt="" coords="5,123,203,491"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="59,5,149,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,87,107,123,102,123,104,92"/>
+</map>

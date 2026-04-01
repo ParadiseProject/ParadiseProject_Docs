@@ -1,0 +1,5 @@
+<map id="USummonControlPanel" name="USummonControlPanel">
+<area shape="rect" id="Node000001" title="하단 중앙에 배치되는 소환수 슬롯들의 컨테이너입니다." alt="" coords="5,123,180,299"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="48,5,138,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,87,95,123,90,122,92,92"/>
+</map>

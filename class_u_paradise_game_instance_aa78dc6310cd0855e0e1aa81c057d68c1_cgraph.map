@@ -1,0 +1,6 @@
+<map id="UParadiseGameInstance::IsValidPlayerID" name="UParadiseGameInstance::IsValidPlayerID">
+<area shape="rect" id="Node000001" title="데이터 테이블을 조회하여 해당 플레이어 ID가 존재하는지 확인하는 헬퍼 함수" alt="" coords="5,29,173,72"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_game_instance.html#aef686533e89ef74a127adac8322b8c51" title="[템플릿] 특정 테이블에서 ID로 데이터를 찾아 해당 구조체로 반환하는 함수" alt="" coords="221,29,388,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,48,207,50,202,51,173,53"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="264,27,262,19,269,10,283,5,304,3,327,5,343,14,338,13,326,10,304,8,284,10,272,15,267,21,268,30"/>
+</map>

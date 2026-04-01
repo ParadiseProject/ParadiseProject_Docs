@@ -1,0 +1,5 @@
+<map id="UGachaSubsystem::InitializeBanner" name="UGachaSubsystem::InitializeBanner">
+<area shape="rect" id="Node000001" title="새로운 배너의 마스터 데이터를 등록하고 확률 풀을 캐싱합니다." alt="" coords="221,5,412,48"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_summon_panel.html#a1d99769c09b53e232856be2ff791b7a7" title="패널 데이터를 초기화하거나 갱신하는 함수 (데이터 주도적 설계)" alt="" coords="5,5,173,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="203,27,173,29,173,24,208,26"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="AParadiseGachaBoxActor" name="AParadiseGachaBoxActor">
+<area shape="rect" id="Node000001" title="가챠(소환) 연출을 전담하는 박스 액터" alt="" coords="5,123,226,619"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="90,5,141,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,87,118,123,113,123,116,92"/>
+</map>

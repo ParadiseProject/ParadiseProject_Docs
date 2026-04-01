@@ -1,0 +1,14 @@
+<map id="UParadiseGameInstance::IsValidPlayerID" name="UParadiseGameInstance::IsValidPlayerID">
+<area shape="rect" id="Node000001" title="데이터 테이블을 조회하여 해당 플레이어 ID가 존재하는지 확인하는 헬퍼 함수" alt="" coords="754,73,922,116"/>
+<area shape="rect" id="Node000002" href="$class_u_inventory_system.html#a6b7c0b53f7d87787e4e592ab536efadf" title="영웅을 획득하는 함수" alt="" coords="488,5,706,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="756,68,706,53,647,35,647,30,707,48,762,68"/>
+<area shape="rect" id="Node000003" href="$class_a_lobby_player_controller.html#ac2fd3a7bd4873481e34a310f86bec2a4" title="가챠 박스 연출이 끝나고 결과창을 띄워달라는 델리게이트를 받을 콜백 함수" alt="" coords="244,23,440,65"/>
+<area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="736,86,440,57,440,51,741,84"/>
+<area shape="rect" id="Node000005" href="$class_u_inventory_system.html#a98fe12bbcec5a95f69174703c04b2a8c" title="계정 데이터로부터 인벤토리를 초기화하는 함수" alt="" coords="492,107,702,133"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="736,105,703,112,703,106,741,105"/>
+<area shape="rect" id="Node000006" href="$class_u_squad_subsystem.html#a912d68be5be2f6fb80b9f00b4e90cede" title="로비 편성 UI에서 특정 슬롯(0, 1, 2)에 플레이어를 배치할 때 호출합니다." alt="" coords="498,157,697,200"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="772,122,707,148,672,159,671,154,705,143,766,123"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="470,32,441,37,440,32,475,30"/>
+<area shape="rect" id="Node000004" href="$class_a_lobby_player_controller.html#ae75be7126491ab04a8a7b580e174a10c" title="1회 또는 10회 소환 버튼을 눌렀을 때, 본격적인 가챠 연출을 시작합니다." alt="" coords="5,23,196,65"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="226,45,197,47,196,41,231,43"/>
+</map>

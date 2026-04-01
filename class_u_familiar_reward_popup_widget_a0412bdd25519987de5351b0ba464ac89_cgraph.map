@@ -1,0 +1,6 @@
+<map id="UFamiliarRewardPopupWidget::ShowFamiliarReward" name="UFamiliarRewardPopupWidget::ShowFamiliarReward">
+<area shape="rect" id="Node000001" title="퍼밀리어 아이콘을 세팅하고 등장 애니메이션을 재생합니다." alt="" coords="5,29,206,72"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_game_instance.html#aef686533e89ef74a127adac8322b8c51" title="[템플릿] 특정 테이블에서 ID로 데이터를 찾아 해당 구조체로 반환하는 함수" alt="" coords="254,29,421,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="206,48,241,50,235,51,206,53"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="294,27,292,19,299,10,314,5,337,3,362,5,379,14,373,13,361,10,337,8,315,10,302,15,297,21,298,30"/>
+</map>

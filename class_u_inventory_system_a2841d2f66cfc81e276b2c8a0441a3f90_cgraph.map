@@ -1,0 +1,6 @@
+<map id="UInventorySystem::FindEquipmentSlot" name="UInventorySystem::FindEquipmentSlot">
+<area shape="rect" id="Node000001" title="아이템 ID를 기반으로 장착되어야 할 슬롯을 찾습니다." alt="" coords="5,37,254,64"/>
+<area shape="rect" id="Node000002" href="$class_u_paradise_game_instance.html#aef686533e89ef74a127adac8322b8c51" title="[템플릿] 특정 테이블에서 ID로 데이터를 찾아 해당 구조체로 반환하는 함수" alt="" coords="302,29,469,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="254,48,289,51,283,51,254,53"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="337,27,335,19,343,10,360,5,385,3,413,5,431,14,425,13,411,10,385,8,361,10,346,15,340,21,342,30"/>
+</map>

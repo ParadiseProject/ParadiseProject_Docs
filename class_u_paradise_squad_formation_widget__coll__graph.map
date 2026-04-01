@@ -1,0 +1,5 @@
+<map id="UParadiseSquadFormationWidget" name="UParadiseSquadFormationWidget">
+<area shape="rect" id="Node000001" title="좌측 상단 편성 슬롯(메인/서브/유닛)을 관리하는 뷰 위젯" alt="" coords="5,123,213,427"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="64,5,154,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,87,112,124,107,123,109,92"/>
+</map>
